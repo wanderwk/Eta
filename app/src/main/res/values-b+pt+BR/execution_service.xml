@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="execution_channel">Tarefas em execução</string>
+    <string name="execution_title">O Eta está em execução</string>
+    <plurals name="execution_summary">
+        <item quantity="one">%1$d tarefa em execução. Volte ao Eta para ver o progresso.</item>
+        <item quantity="other">%1$d tarefas em execução. Volte ao Eta para ver o progresso.</item>
+    </plurals>
+    <plurals name="execution_title_tasks">
+        <item quantity="one">%1$d tarefa em andamento</item>
+        <item quantity="other">%1$d tarefas em andamento</item>
+    </plurals>
+    <string name="execution_stop">Parar tarefas em execução</string>
+    <string name="execution_action_open">Abrir</string>
+    <string name="execution_action_stop">Parar</string>
+    <string name="execution_chip_running">Trabalhando</string>
+    <string name="execution_chip_answering">Respondendo</string>
+    <string name="execution_bg_cmd_channel">Resultados de comandos em segundo plano</string>
+    <plurals name="execution_bg_cmd_running">
+        <item quantity="one">%1$d comando em segundo plano em execução</item>
+        <item quantity="other">%1$d comandos em segundo plano em execução</item>
+    </plurals>
+    <string name="execution_bg_cmd_completed">Comando em segundo plano concluído</string>
+    <string name="execution_bg_cmd_timed_out">Tempo limite do comando em segundo plano esgotado</string>
+    <string name="execution_bg_cmd_stopped">Comando em segundo plano interrompido</string>
+    <string name="execution_bg_cmd_interrupted">Comando em segundo plano interrompido</string>
+    <string name="execution_bg_cmd_failed">Falha no comando em segundo plano</string>
+    <string name="execution_bg_cmd_open_hint">Veja o status e os logs em tarefas em segundo plano no Terminal</string>
+    <string name="execution_bg_cmd_exit_code">Código de saída %1$d</string>
+</resources>
