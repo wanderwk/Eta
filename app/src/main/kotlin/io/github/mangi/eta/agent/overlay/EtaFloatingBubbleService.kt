@@ -48,7 +48,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.PointerEventType
-import androidx.compose.ui.input.pointer.PointerInputScope
+import androidx.compose.ui.input.pointer.AwaitPointerEventScope
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.ViewCompositionStrategy
@@ -574,7 +574,7 @@ internal class EtaFloatingBubbleService : Service(), LifecycleOwner, SavedStateR
 
     // ------------------------------------------------------------------ gestos
 
-    private suspend fun PointerInputScope.detectBubbleGestures() {
+    private suspend fun AwaitPointerEventScope.detectBubbleGestures() {
         while (true) {
             val down = awaitFirstDown()
             down.consume()
@@ -1212,7 +1212,7 @@ internal class EtaFloatingBubbleService : Service(), LifecycleOwner, SavedStateR
                     shape = CircleShape,
                 )
                 .semantics { contentDescription = description }
-                .pointerInput(Unit) { detectBubbleGestures() },
+                .pointerInput(Unit) { awaitPointerEventScope { detectBubbleGestures() } },
             contentAlignment = Alignment.Center,
         ) {
             Icon(
