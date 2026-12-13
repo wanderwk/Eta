@@ -211,3 +211,11 @@ dependencies {
     testImplementation(libs.room.testing)
     testImplementation(libs.robolectric)
 }
+
+// Fork pt-BR (diagnostico CI): anota cada tarefa executada no GitHub Actions
+// para identificar a etapa da falha sem acesso aos logs completos.
+tasks.configureEach {
+    doFirst {
+        println("::notice::TASK_START $path")
+    }
+}
