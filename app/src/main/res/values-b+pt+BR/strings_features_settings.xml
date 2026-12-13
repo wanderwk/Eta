@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Configurações dos recursos do assistente flutuante -->
+    <string name="features_settings_title">Recursos</string>
+    <string name="features_settings_ocr_title">OCR offline</string>
+    <string name="features_settings_ocr_summary">Reconhece o texto da área marcada da tela no próprio aparelho, sem enviar para um servidor</string>
+    <string name="features_settings_translate_title">Traduzir tela</string>
+    <string name="features_settings_translate_summary">Traduz o texto da área marcada da tela</string>
+    <string name="features_settings_gestures_title">Gestos da bolha</string>
+    <string name="features_settings_gestures_summary">Toque duplo na bolha marca uma área; deslizar rápido abre ou fecha o painel</string>
+    <string name="features_settings_tile_title">Tile nas configurações rápidas</string>
+    <string name="features_settings_tile_summary">Mostra o tile do Eta no painel de configurações rápidas</string>
+    <string name="features_settings_widget_title">Widget na tela inicial</string>
+    <string name="features_settings_widget_summary">Permite o widget do Eta na tela inicial</string>
+    <string name="features_settings_battery_title">Economia de bateria</string>
+    <string name="features_settings_battery_summary">Adia as tarefas agendadas enquanto a bateria estiver baixa e o aparelho não estiver carregando</string>
+    <string name="features_settings_battery_threshold_title">Limiar de bateria</string>
+    <string name="features_settings_battery_threshold_summary">Adia as tarefas agendadas neste nível de bateria ou abaixo dele</string>
+    <string name="features_settings_battery_threshold_option">%1$d%%</string>
+    <string name="features_settings_note">Desligar o tile ou o widget remove o componente na hora; ao religar, pode ser preciso adicioná-lo de novo pelo painel do sistema ou pela tela inicial.</string>
+
+    <!-- Tarefa agendada adiada pela economia de bateria -->
+    <string name="scheduled_skip_battery_saver">Adiada pela economia de bateria: bateria em %1$d%% (limiar de %2$d%%) e sem carregar</string>
+</resources>
