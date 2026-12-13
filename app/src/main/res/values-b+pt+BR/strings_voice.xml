@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Assistant foreground service & overlay suggestions -->
+    <string name="voice_i18n_fg_listening">O Eta está ouvindo</string>
+    <string name="voice_i18n_fg_speaking">O Eta está lendo em voz alta</string>
+    <string name="voice_i18n_fg_channel_name">Voz do assistente</string>
+    <string name="voice_i18n_fg_content_text">Ativo apenas enquanto a sobreposição do assistente estiver visível</string>
+    <string name="voice_i18n_fg_action_stop">Parar</string>
+    <string name="voice_i18n_fg_permission_denied">O sistema não permite que a sobreposição use áudio. Verifique a permissão do microfone e as configurações do assistente digital padrão.</string>
+    <string name="voice_i18n_suggestion_summarize_screen">Resumir a tela</string>
+    <string name="voice_i18n_suggestion_explain_page">Explicar esta página</string>
+    <string name="voice_i18n_suggestion_extract_key_info">Extrair informações principais</string>
+
+    <!-- Speech input & recognition progress -->
+    <string name="voice_i18n_progress_connecting">Conectando</string>
+    <string name="voice_i18n_progress_hold_to_talk">Solte para enviar, deslize para cancelar</string>
+    <string name="voice_i18n_progress_listening_tap_done">Ouvindo, toque em Concluir para terminar</string>
+    <string name="voice_i18n_progress_recognizing">Reconhecendo</string>
+    <string name="voice_i18n_progress_recognizing_and_sending">Reconhecendo e enviando</string>
+    <string name="voice_i18n_progress_refining">Revisando</string>
+    <string name="voice_i18n_progress_uploading_audio">Enviando gravação</string>
+    <string name="voice_i18n_progress_waiting_file_transcription">Aguardando a transcrição do arquivo, toque para cancelar a qualquer momento</string>
+
+    <!-- Speech text readable formatting -->
+    <string name="voice_i18n_speech_text_ordered_item">"Item %1$d: "</string>
+    <string name="voice_i18n_speech_text_task_done">"Concluído: "</string>
+    <string name="voice_i18n_speech_text_task_todo">"Incompleto: "</string>
+
+    <!-- General speech errors, permissions, audio & network -->
+    <string name="voice_i18n_credentials_decrypt_failed">Não foi possível descriptografar as credenciais de voz. Insira-as novamente e salve.</string>
+    <string name="voice_i18n_mic_permission_required">Permita que o Eta use o microfone</string>
+    <string name="voice_i18n_service_timeout">O serviço de voz expirou. Tente novamente.</string>
+    <string name="voice_i18n_network_unavailable">Não foi possível conectar ao serviço de voz. Verifique sua rede.</string>
+    <string name="voice_i18n_service_unreadable_data">O serviço de voz retornou dados ilegíveis</string>
+    <string name="voice_i18n_http_response_too_large">A resposta do serviço de voz é grande demais</string>
+    <string name="voice_i18n_http_auth_failed">Falha na autenticação do serviço de voz. Verifique suas credenciais e permissões.</string>
+    <string name="voice_i18n_http_rate_limited">Solicitações demais ao serviço de voz. Tente novamente mais tarde.</string>
+    <string name="voice_i18n_http_request_failed">Falha na solicitação ao serviço de voz (HTTP %1$d)</string>
+    <string name="voice_i18n_audio_focus_unavailable">Não é possível obter o foco de áudio agora. Tente novamente mais tarde.</string>
+    <string name="voice_i18n_audio_playback_failed">Falha na reprodução de áudio</string>
+    <string name="voice_i18n_audio_format_or_length_invalid">Formato ou duração do áudio de voz inválido</string>
+    <string name="voice_i18n_audio_incomplete">O áudio de voz está incompleto. Tente novamente.</string>
+    <string name="voice_i18n_audio_chunk_too_large">O bloco de áudio de voz é grande demais</string>
+    <string name="voice_i18n_socket_receive_backpressure">Os dados de voz não puderam ser processados a tempo. Tente novamente.</string>
+    <string name="voice_i18n_socket_send_backpressure">O envio pela rede ficou atrasado. Verifique sua rede e tente novamente.</string>
+    <string name="voice_i18n_upload_backpressure">O envio pela rede ficou atrasado. Tente novamente.</string>
+
+    <!-- Recording & playback validation -->
+    <string name="voice_i18n_recorder_format_unsupported">Este dispositivo não suporta o formato de gravação de voz necessário</string>
+    <string name="voice_i18n_recorder_init_failed">Não foi possível inicializar o microfone</string>
+    <string name="voice_i18n_recorder_mic_busy">O microfone está indisponível e pode estar em uso por outro app</string>
+    <string name="voice_i18n_recorder_read_failed">Falha ao ler do microfone</string>
+    <string name="voice_i18n_recording_too_long">A gravação excede a duração máxima</string>
+    <string name="voice_i18n_no_audio_recorded">Nenhum áudio foi gravado. Tente novamente.</string>
+    <string name="voice_i18n_no_speech_recognized">Nenhuma fala detectada. Tente novamente.</string>
+    <string name="voice_i18n_playback_no_readable_text">Esta mensagem não tem texto legível</string>
+    <string name="voice_i18n_playback_text_too_long">O texto é longo demais. Escolha uma resposta mais curta para ler em voz alta.</string>
+
+    <!-- Configuration & OSS validation -->
+    <string name="voice_i18n_config_required_field">Configure %1$s primeiro</string>
+    <string name="voice_i18n_config_tts_required">Configure a síntese de voz em Configurações primeiro</string>
+    <string name="voice_i18n_tts_provider_not_selected">Selecione um serviço de síntese de voz primeiro</string>
+    <string name="voice_i18n_tts_uses_segmented_streaming">O serviço de voz atual usa síntese por streaming segmentado</string>
+    <string name="voice_i18n_asr_requires_streaming">O serviço de voz atual requer reconhecimento por streaming</string>
+    <string name="voice_i18n_config_style_too_long">Mantenha o estilo de leitura em até 500 caracteres</string>
+    <string name="voice_i18n_config_minimax_speed_range">A velocidade de fala do MiniMax deve ficar entre 0.5x e 2x</string>
+    <string name="voice_i18n_config_oss_bucket_prefix_invalid">Verifique o nome do bucket OSS e o prefixo do diretório</string>
+    <string name="voice_i18n_config_base_url_invalid">A URL base deve ser uma URL HTTPS sem credenciais nem parâmetros de consulta</string>
+    <string name="voice_i18n_oss_endpoint_invalid">O endpoint OSS deve ser um domínio regional padrão, sem caminho nem porta</string>
+    <string name="voice_i18n_oss_pending_cleanup_limit">Gravações demais aguardando limpeza. Verifique as permissões de exclusão do OSS e reinicie o Eta.</string>
+    <string name="voice_i18n_oss_cleanup_record_failed">Não foi possível registrar as informações de limpeza da gravação</string>
+
+    <!-- Configuration field labels -->
+    <string name="voice_i18n_field_voice">uma voz</string>
+    <string name="voice_i18n_field_qwen_tts_api_key">Chave de API TTS do Qwen</string>
+    <string name="voice_i18n_field_doubao_tts_credentials">Credenciais TTS do Doubao</string>
+    <string name="voice_i18n_field_doubao_app_id">App ID do Doubao</string>
+    <string name="voice_i18n_field_gemini_tts_api_key">Chave de API TTS do Gemini</string>
+    <string name="voice_i18n_field_minimax_tts_api_key">Chave de API TTS do MiniMax</string>
+    <string name="voice_i18n_field_mimo_tts_api_key">Chave de API TTS do MiMo</string>
+    <string name="voice_i18n_field_deepseek_tts_api_key">Chave de API TTS do DeepSeek</string>
+    <string name="voice_i18n_field_mimo_asr_api_key">Chave de API de reconhecimento do MiMo</string>
+    <string name="voice_i18n_field_deepseek_asr_api_key">Chave de API de reconhecimento do DeepSeek</string>
+    <string name="voice_i18n_field_doubao_asr_credentials">Credenciais de reconhecimento do Doubao</string>
+    <string name="voice_i18n_field_qwen_asr_api_key">Chave de API de reconhecimento do Qwen</string>
+    <string name="voice_i18n_field_oss_bucket">Bucket OSS</string>
+    <string name="voice_i18n_field_oss_region">Região OSS</string>
+    <string name="voice_i18n_field_oss_access_key_id">AccessKey ID do OSS</string>
+    <string name="voice_i18n_field_oss_access_key_secret">AccessKey Secret do OSS</string>
+
+    <!-- Transcript refiner errors -->
+    <string name="voice_i18n_refiner_chat_model_required">Configure um modelo de chat primeiro</string>
+    <string name="voice_i18n_refiner_returned_tool_call">O modelo de revisão retornou uma chamada de ferramenta</string>
+    <string name="voice_i18n_refiner_incomplete_response">O modelo de revisão retornou uma resposta incompleta</string>
+
+    <!-- Qwen ASR & TTS -->
+    <string name="voice_i18n_qwen_asr_failed">Falha no reconhecimento do Qwen. Verifique as permissões do modelo e a configuração.</string>
+    <string name="voice_i18n_qwen_asr_connection_ended_early">A conexão de reconhecimento do Qwen foi encerrada inesperadamente</string>
+    <string name="voice_i18n_file_transcription_invalid_task_id">ID de tarefa de transcrição de arquivo inválido</string>
+    <string name="voice_i18n_qwen_file_transcription_failed">Falha na transcrição de arquivo do Qwen. Verifique as permissões do serviço.</string>
+    <string name="voice_i18n_file_transcription_unknown_status">A transcrição de arquivo retornou um status de tarefa desconhecido</string>
+    <string name="voice_i18n_qwen_tts_failed">Falha na síntese de voz do Qwen. Verifique sua configuração.</string>
+    <string name="voice_i18n_qwen_tts_stream_failed">Falha na síntese de voz do Qwen. Verifique as permissões do modelo e a configuração.</string>
+    <string name="voice_i18n_qwen_tts_connection_ended_early">A conexão de síntese de voz do Qwen foi encerrada inesperadamente</string>
+
+    <!-- Doubao ASR & TTS -->
+    <string name="voice_i18n_doubao_asr_invalid_frame">O reconhecimento do Doubao retornou um quadro de protocolo de áudio inválido</string>
+    <string name="voice_i18n_doubao_asr_failed_code">Falha no reconhecimento do Doubao (%1$d)</string>
+    <string name="voice_i18n_doubao_asr_connection_ended_early">A conexão de reconhecimento do Doubao foi encerrada inesperadamente</string>
+    <string name="voice_i18n_doubao_tts_invalid_frame">A síntese de voz do Doubao retornou um quadro de protocolo inválido</string>
+    <string name="voice_i18n_doubao_tts_failed_code">Falha na síntese de voz do Doubao (%1$d)</string>
+    <string name="voice_i18n_doubao_tts_stream_failed">Falha na síntese de voz do Doubao. Verifique a voz e a configuração do serviço.</string>
+    <string name="voice_i18n_doubao_tts_connection_ended_early">A conexão de síntese de voz do Doubao foi encerrada inesperadamente</string>
+
+    <!-- DeepSeek ASR & TTS -->
+    <string name="voice_i18n_deepseek_asr_size_limit">A gravação excede o limite de 8 MiB do reconhecimento do DeepSeek</string>
+    <string name="voice_i18n_deepseek_asr_failed">Falha no reconhecimento de voz do DeepSeek. Verifique as permissões do serviço e a configuração.</string>
+    <string name="voice_i18n_deepseek_asr_invalid_result">O DeepSeek não retornou um resultado de reconhecimento válido</string>
+    <string name="voice_i18n_deepseek_tts_stream_char_limit">O texto excede o limite de caracteres da sessão de streaming do DeepSeek</string>
+    <string name="voice_i18n_deepseek_tts_content_filter">O DeepSeek não conseguiu sintetizar este texto. Ajuste-o e tente novamente.</string>
+    <string name="voice_i18n_deepseek_tts_invalid_input">Parâmetros ou texto de síntese de voz do DeepSeek inválidos</string>
+    <string name="voice_i18n_deepseek_tts_failed_code">Falha na síntese de voz do DeepSeek (%1$s)</string>
+    <string name="voice_i18n_deepseek_tts_connection_ended_early">A conexão de síntese de voz do DeepSeek foi encerrada inesperadamente</string>
+
+    <!-- Gemini TTS -->
+    <string name="voice_i18n_gemini_tts_unsupported_audio_format">O Gemini retornou um formato de áudio não suportado</string>
+    <string name="voice_i18n_gemini_tts_incomplete">O Gemini não terminou de ler em voz alta. Encurte o texto ou ajuste o estilo e tente novamente.</string>
+    <string name="voice_i18n_gemini_tts_auth_failed">Falha na autenticação do Gemini. Verifique sua chave de API, região e permissões do modelo.</string>
+    <string name="voice_i18n_gemini_tts_rate_limited">Cota do Gemini excedida ou solicitações demais. Tente novamente mais tarde.</string>
+    <string name="voice_i18n_gemini_tts_failed">Falha na síntese de voz do Gemini. Verifique as permissões do modelo e a configuração.</string>
+
+    <!-- MiMo ASR & TTS -->
+    <string name="voice_i18n_mimo_asr_size_limit">A gravação excede o limite de tamanho do reconhecimento do MiMo</string>
+    <string name="voice_i18n_mimo_asr_failed">Falha no reconhecimento de voz do MiMo. Verifique as permissões do serviço e a configuração.</string>
+    <string name="voice_i18n_mimo_asr_no_result">O MiMo não retornou um resultado de reconhecimento</string>
+    <string name="voice_i18n_mimo_asr_incomplete">O resultado do reconhecimento do MiMo está incompleto. Encurte a gravação e tente novamente.</string>
+    <string name="voice_i18n_mimo_asr_content_filter">O MiMo não conseguiu processar esta gravação. Tente novamente.</string>
+    <string name="voice_i18n_mimo_asr_abnormal_finish">O MiMo não concluiu o reconhecimento de voz normalmente</string>
+    <string name="voice_i18n_mimo_asr_invalid_result">O MiMo retornou um resultado de reconhecimento inválido</string>
+    <string name="voice_i18n_mimo_tts_failed">Falha na síntese de voz do MiMo. Verifique as permissões do serviço e a configuração.</string>
+    <string name="voice_i18n_mimo_tts_no_audio_data">O MiMo não retornou dados de áudio</string>
+    <string name="voice_i18n_mimo_tts_invalid_audio_data">O MiMo retornou dados de áudio inválidos</string>
+    <string name="voice_i18n_mimo_tts_incomplete">A síntese de voz do MiMo está incompleta. Encurte o texto e tente novamente.</string>
+    <string name="voice_i18n_mimo_tts_content_filter">O MiMo não conseguiu sintetizar este texto. Ajuste-o e tente novamente.</string>
+    <string name="voice_i18n_mimo_tts_unknown_status">O MiMo retornou um status de voz desconhecido</string>
+    <string name="voice_i18n_mimo_tts_invalid_encoding">Codificação de áudio do MiMo inválida</string>
+
+    <!-- MiniMax TTS -->
+    <string name="voice_i18n_minimax_tts_invalid_status">O MiniMax retornou um status de áudio inválido</string>
+    <string name="voice_i18n_minimax_tts_encoding_incomplete">Codificação de áudio do MiniMax incompleta</string>
+    <string name="voice_i18n_minimax_tts_encoding_invalid">Codificação de áudio do MiniMax inválida</string>
+    <string name="voice_i18n_minimax_tts_timeout">A síntese de voz do MiniMax expirou. Tente novamente.</string>
+    <string name="voice_i18n_minimax_tts_rate_limited">Solicitações demais ao MiniMax. Tente novamente mais tarde.</string>
+    <string name="voice_i18n_minimax_tts_auth_failed">Falha na autenticação do MiniMax. Verifique sua chave de API.</string>
+    <string name="voice_i18n_minimax_tts_invalid_config">O MiniMax não consegue processar o texto ou a voz atual. Verifique sua configuração.</string>
+    <string name="voice_i18n_minimax_tts_failed_code">Falha na síntese de voz do MiniMax (%1$d)</string>
+</resources>
