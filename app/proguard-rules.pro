@@ -70,3 +70,19 @@
 -keep class io.github.mangi.eta.agent.virtualdisplay.VirtualDisplayCommandMain {
     public static void main(java.lang.String[]);
 }
+
+# ML Kit (OCR/translate/language-id do fork): anotacoes e APIs opcionais ausentes
+-dontwarn com.google.android.odml.image.**
+-dontwarn com.google.mlkit.vision.interfaces.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn org.checkerframework.**
+-dontwarn com.google.auto.value.**
+-dontwarn com.google.firebase.components.Component$Instantiation
+-dontwarn com.google.firebase.components.Component$ComponentType
+-dontwarn com.google.android.apps.common.proguard.UsedByNative
+# Runtime (JNI/reflexao sob R8 full mode)
+-keep class com.google.mlkit.nl.languageid.internal.LanguageIdentificationJni { *; }
+-keep class com.google.mlkit.nl.translate.internal.TranslateJni { *; }
+-keep class com.google.mlkit.** { *; }
+-keep class com.google.android.gms.internal.mlkit_*.** { *; }
