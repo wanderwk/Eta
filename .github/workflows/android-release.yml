@@ -1,67 +1,108 @@
+name: Eta Build
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Lint e testes
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Configurar ambiente
+        uses: ./.github/actions/setup-build
+      - name: Lint e testes
+        run: >-
+          ./gradlew --no-daemon --no-configuration-cache --continue
+          :app:lintRelease :app:testReleaseUnitTest
+      - name: Upload de relatorios
+        if: failure()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: verify-reports
+          path: |
+            app/build/reports/
+            app/build/test-results/
+          if-no-files-found: ignore
+          retention-days: 7
+
+  build-apks:
+    name: Build Release APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Configurar ambiente
+        uses: ./.github/actions/setup-build
+      - name: Assinatura e build Release
+        env:
+          ETA_RELEASE_KEYSTORE_BASE64: ${{ secrets.ETA_RELEASE_KEYSTORE_BASE64 }}
+          ETA_RELEASE_STORE_PASSWORD: ${{ secrets.ETA_RELEASE_STORE_PASSWORD }}
+          ETA_RELEASE_KEY_ALIAS: ${{ secrets.ETA_RELEASE_KEY_ALIAS }}
+          ETA_RELEASE_KEY_PASSWORD: ${{ secrets.ETA_RELEASE_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          export ETA_RELEASE_STORE_FILE="$RUNNER_TEMP/eta-release.jks"
+          secret_count=0
+          for value in "$ETA_RELEASE_KEYSTORE_BASE64" "$ETA_RELEASE_STORE_PASSWORD" "$ETA_RELEASE_KEY_ALIAS" "$ETA_RELEASE_KEY_PASSWORD"; do
+            if [[ -n "$value" ]]; then
+              secret_count=$((secret_count + 1))
+            fi
+          done
+          if [[ "$secret_count" -eq 4 ]]; then
+            printf '%s' "$ETA_RELEASE_KEYSTORE_BASE64" | base64 --decode > "$ETA_RELEASE_STORE_FILE"
+          elif [[ "$secret_count" -eq 0 ]]; then
+            export ETA_RELEASE_STORE_PASSWORD="$(openssl rand -hex 32)"
+            export ETA_RELEASE_KEY_PASSWORD="$(openssl rand -hex 32)"
+            export ETA_RELEASE_KEY_ALIAS="eta-release"
+            keytool -genkeypair -noprompt -keystore "$ETA_RELEASE_STORE_FILE" -storetype PKCS12 -storepass:env ETA_RELEASE_STORE_PASSWORD -keypass:env ETA_RELEASE_KEY_PASSWORD -alias "$ETA_RELEASE_KEY_ALIAS" -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=Eta Fork Release, OU=CI, O=wanderwk, L=Unknown, ST=Unknown, C=BR" >/dev/null
+            echo "::warning::ETA_RELEASE_* secrets ausentes; usando chave efemera deste build."
+          else
+            echo "::error::Secrets ETA_RELEASE_* incompletos; configure todos os quatro ou nenhum."
+            exit 1
+          fi
+          metadata_arg=()
+          if [[ "$GITHUB_REF_TYPE" != "tag" ]]; then
+            metadata_arg=("-Peta.buildMetadata=${GITHUB_SHA::7}")
+          fi
+          ./gradlew --no-daemon --no-configuration-cache "${metadata_arg[@]}" :app:assembleRelease
+      - name: Verificar APK
+        id: apk
+        run: |
           shopt -s nullglob
           release_apks=(app/build/outputs/apk/release/Eta-v*.apk)
-          apksigner_path="$(find "$ANDROID_HOME/build-tools" \
-            -type f -name apksigner | sort -V | tail -n 1)"
-
+          apksigner_path="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
           if [[ ${#release_apks[@]} -ne 1 ]]; then
-            echo "::error::Release APK 数量异常（${#release_apks[@]}）。"
+            echo "::error::Release APK quantidade anormal (${#release_apks[@]})."
             exit 1
           fi
           if [[ -z "$apksigner_path" ]]; then
-            echo "::error::未找到 apksigner。"
+            echo "::error::apksigner nao encontrado."
             exit 1
           fi
-
           "$apksigner_path" verify "${release_apks[0]}"
-
-          # 发版标签必须与 versionName 一致，避免标签与安装包版本错位
-          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            version_name="$(jq -r '.elements[0].versionName' \
-              app/build/outputs/apk/release/output-metadata.json)"
-            if [[ "$GITHUB_REF_NAME" != "v$version_name" ]]; then
-              echo "::error::标签 $GITHUB_REF_NAME 与 versionName $version_name 不一致。"
-              exit 1
-            fi
-          fi
           echo "release_path=${release_apks[0]}" >> "$GITHUB_OUTPUT"
-
-      - name: 上传 Release APK
+      - name: Upload Release APK
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
         with:
           path: ${{ steps.apk.outputs.release_path }}
           archive: false
           if-no-files-found: error
           retention-days: 14
-
-  # 构建 job 持有签名 Secrets，写 Release 的权限单独放在这里，且只在发版标签上运行
-  draft-release:
-    name: 创建 Release 草稿
-    needs: [verify, build-apks]
-    if: github.ref_type == 'tag'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: write
-
-    steps:
-      # 未压缩上传的 Artifact 以文件名命名。文件名不经 job outputs 传递：
-      # 输出值只要包含任一 Secret 的子串就会被 Actions 整体丢弃，下载步骤随之退化为下载全部产物。
-      # 标签已在构建 job 中校验等于 v<versionName>，Gradle 产物名为 Eta-v<versionName>.apk，可直接由标签推导。
-      - name: 下载 Release APK
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8
-        with:
-          name: Eta-${{ github.ref_name }}.apk
-          path: ${{ runner.temp }}/release
-
-      # 只建草稿：草稿不会出现在 releases/latest，App 内更新检查要等维护者手动发布后才可见
-      - name: 创建 Release 草稿
-        env:
-          GH_TOKEN: ${{ github.token }}
-          APK_PATH: ${{ runner.temp }}/release/Eta-${{ github.ref_name }}.apk
-        run: >-
-          gh release create "$GITHUB_REF_NAME" "$APK_PATH"
-          --repo "$GITHUB_REPOSITORY"
-          --draft
-          --verify-tag
-          --title "$GITHUB_REF_NAME"
-          --generate-notes
