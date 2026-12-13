@@ -58,7 +58,13 @@ android {
                 storeFile = file(requireNotNull(releaseStoreFile))
                 storePassword = releaseStorePassword
                 keyAlias = releaseKeyAlias
-                keyPassword = releaseKeyPassword
+                // Fork CI: a chave efemera e PKCS12 (senha da chave == senha do
+                // keystore); o workflow gera senhas diferentes, entao usa a do store.
+                keyPassword = if (releaseKeyAlias == "eta-release") {
+                    releaseStorePassword
+                } else {
+                    releaseKeyPassword
+                }
             }
         }
     }
