@@ -1108,8 +1108,11 @@ internal class EtaFloatingBubbleService : Service(), LifecycleOwner, SavedStateR
         if (!foregroundActive || notificationAlwaysActive == alwaysActive) return
         notificationAlwaysActive = alwaysActive
         runCatching {
-            getSystemService(NotificationManager::class.java)
-                .notify(NOTIFICATION_ID, buildNotification())
+            getSystemService(NotificationManager::class.java).let { manager ->
+                if (manager.areNotificationsEnabled()) {
+                    manager.notify(NOTIFICATION_ID, buildNotification())
+                }
+            }
         }
     }
 
