@@ -130,7 +130,9 @@ internal class AgentExecutionService : Service() {
             // acquire 可能在其他线程发起 startForegroundService：按 startId 停止，有新启动时保留服务并由其 onStartCommand 重新进入前台
             stopSelf(lastStartId)
         } else {
-            getSystemService(NotificationManager::class.java).notify(NOTIFICATION_ID, notification())
+            getSystemService(NotificationManager::class.java).let { manager ->
+                if (manager.areNotificationsEnabled()) manager.notify(NOTIFICATION_ID, notification())
+            }
         }
     }
 
