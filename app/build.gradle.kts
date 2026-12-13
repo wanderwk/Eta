@@ -120,6 +120,8 @@ android {
         checkReleaseBuilds = false
         // versionCode 采用日期编码，已发布值只能递增；上限 2100000000 足够覆盖到 2099 年。
         disable += "HighAppVersionCode"
+        // Fork pt-BR: traducao completa em pt-BR; zh-Hans/zh-Hant nao tem as strings novas do fork.
+        disable += "MissingTranslation"
     }
 
     testOptions {
@@ -216,6 +218,6 @@ dependencies {
 // para identificar a etapa da falha sem acesso aos logs completos.
 tasks.configureEach {
     doFirst {
-        println("::notice::TASK_START $path")
+        println("::warning::TASK_START $path")
     }
 }
