@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tile das configurações rápidas (EtaQuickSettingsTileService) -->
+    <string name="quick_settings_tile_label">Bolha do Eta</string>
+    <string name="quick_settings_tile_subtitle_on">Ligada</string>
+    <string name="quick_settings_tile_subtitle_off">Desligada</string>
+    <string name="quick_settings_tile_subtitle_permission_needed">Permissão de sobreposição necessária</string>
+
+    <!-- Widget da tela inicial (EtaHomeWidgetProvider) -->
+    <string name="home_widget_label">Atalhos do Eta</string>
+    <string name="home_widget_description">Pergunte ao Eta, marque uma área da tela ou ligue e desligue a bolha flutuante</string>
+    <string name="home_widget_title">Eta</string>
+    <string name="home_widget_action_ask">Perguntar</string>
+    <string name="home_widget_action_mark_area">Marcar área</string>
+    <string name="home_widget_action_bubble_on">Bolha: ligada</string>
+    <string name="home_widget_action_bubble_off">Bolha: desligada</string>
+</resources>
