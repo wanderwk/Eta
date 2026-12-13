@@ -217,13 +217,10 @@ dependencies {
 // Fork pt-BR (diagnostico CI): anota cada tarefa executada no GitHub Actions
 // para identificar a etapa da falha sem acesso aos logs completos.
 tasks.configureEach {
-    val diagnostic = listOf(
-        "compileReleaseKotlin", "compileReleaseJavaWithJavac", "kspReleaseKotlin",
-        "processReleaseResources", "mergeReleaseResources", "checkReleaseDuplicateClasses",
-        "minifyReleaseWithR8", "shrinkReleaseRes", "packageRelease", "assembleRelease",
-        "lintVitalRelease", "dexBuilderRelease", "mergeDexRelease", "mergeReleaseNativeLibs",
-        "stripReleaseDebugSymbols", "lintRelease", "testReleaseUnitTest",
-    ).any { name.contains(it) }
+    val diagnostic = name in setOf(
+        "compileReleaseKotlin", "minifyReleaseWithR8", "shrinkReleaseRes",
+        "assembleRelease", "lintVitalRelease", "mergeDexRelease", "packageRelease",
+    )
     if (diagnostic) {
         doFirst { println("::warning::TASK_START $path") }
         doLast { println("::warning::TASK_OK $path") }
