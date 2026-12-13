@@ -1,147 +1,159 @@
 # Eta
 
-**简体中文** | [English](README_EN.md)
+**Português (Brasil)** | [English](README_EN.md) | [简体中文 (projeto original)](https://github.com/Mangi-11/Eta)
 
-[![GitHub Stars](https://img.shields.io/github/stars/Mangi-11/Eta?logo=github&label=Stars&color=1677FF)](https://github.com/Mangi-11/Eta/stargazers)
-[![GitHub Releases 累计下载量](https://img.shields.io/github/downloads/Mangi-11/Eta/total?logo=github&label=Downloads&color=1677FF)](https://github.com/Mangi-11/Eta/releases)
+[![GitHub Stars](https://img.shields.io/github/stars/wanderwk/Eta?logo=github&label=Stars&color=1677FF)](https://github.com/wanderwk/Eta/stargazers)
+[![Downloads das Releases no GitHub](https://img.shields.io/github/downloads/wanderwk/Eta/total?logo=github&label=Downloads&color=1677FF)](https://github.com/wanderwk/Eta/releases)
 ![minSdk 34](https://img.shields.io/badge/minSdk-34-3DDC84?logo=android&logoColor=white)
-![Deep integrations for ColorOS and HyperOS](https://img.shields.io/badge/ROM%20Integrations-ColorOS%20%26%20HyperOS-1677FF)
-[![GPL-3.0 License](https://img.shields.io/github/license/Mangi-11/Eta?color=1677FF)](LICENSE)
+![Integrações profundas com ColorOS e HyperOS](https://img.shields.io/badge/Integra%C3%A7%C3%B5es%20de%20ROM-ColorOS%20%26%20HyperOS-1677FF)
+[![Licença GPL-3.0](https://img.shields.io/github/license/wanderwk/Eta?color=1677FF)](LICENSE)
 
-<a href="https://trendshift.io/repositories/116433"><img src="https://trendshift.io/api/badge/trendshift/repositories/116433/daily?language=Kotlin" alt="Eta · Trendshift Kotlin 日榜" width="250" height="55"></a>
+> **Este é um fork** do projeto original [Mangi-11/Eta](https://github.com/Mangi-11/Eta), mantido por [蛮吉 (Mangi-11)](https://github.com/Mangi-11). Todo o crédito pelo Eta é do projeto original; este fork adiciona a tradução para português brasileiro e as melhorias listadas em [Melhorias deste fork](#melhorias-deste-fork). A licença continua sendo a GPL-3.0.
 
-**大模型时代的 Android 系统级 AI 助手与移动设备 Agent。**
+**Um assistente de IA em nível de sistema e agente móvel para Android na era dos LLMs.**
 
-**Eta** 是面向手机与移动设备设计的 AI Agent，结合了 [Codex](https://openai.com/codex/) 这类 Coding Agent 的自主规划与执行能力，以及[豆包手机助手](https://o.doubao.com/)的跨应用 GUI 操作体验。
+O **Eta** é um agente de IA feito para celulares e dispositivos móveis, combinando o planejamento e a execução autônomos de agentes de código como o [Codex](https://openai.com/codex/) com a experiência de operar a interface entre aplicativos, como a do [assistente de celular Doubao](https://o.doubao.com/).
 
-Eta 对标手机厂商预装的一方系统助手，围绕 Android 系统服务、厂商 ROM 与个人数据做了深度适配，**目标是做出大模型时代真正的 AI 手机体验**：
+Tendo como referência os assistentes de sistema pré-instalados pelas fabricantes, o Eta se integra profundamente aos serviços do Android, às ROMs das fabricantes e aos dados do aparelho — **com o objetivo de entregar uma experiência de celular com IA de verdade na era dos LLMs**:
 
-- **全方位的手机个人上下文**：直连系统与厂商底层数据及**小布记忆**（含一键闪记或收藏的小红书、抖音、B站图文与视频摘要），按需检索通知、短信验证码、通话、相册（文字与画面搜图）、录音摘要、便签、健康、剪贴板、聊天图片，以及账单收支、行程与外卖快递订单等等。
-- **系统与一方应用原生操作**：直接调用 Android API 与一方应用原生接口读写日历日程、管理闹钟与计时器、操作便签并控制各类系统开关；跨应用任务可在后台受信任**虚拟屏**静默执行。
-- **原生数字助理与系统入口**：将系统默认数字助理切换为 Eta 后，长按电源键即可带屏直唤（早期曾通过 Xposed 接管小布助手与超级小爱，现已演进为原生数字助理），支持 Android 16+ 实时活动（Live Updates / 流体云），并在适配 ROM 上支持电源键路由（唤起 Eta 或 Gemini）与解锁 Google 一圈即搜。
-- **完整的 Agent Runtime 与扩展**：独立实现 Agent Runtime 与 Agent Loop，内置并发 Subagent、定时任务、移动端 PTY 终端与 Linux、AI 生图、长期记忆、Skills、MCP 与酒馆角色陪伴。
+- **Contexto pessoal completo**: acessa diretamente dados do sistema, dados da fabricante e a **Memória Xiaobu** (incluindo posts e resumos de vídeos salvos do Xiaohongshu, Douyin e Bilibili) para recuperar notificações, SMS e códigos de verificação, chamadas, fotos (busca por texto e por imagem), resumos de gravações, notas, dados de saúde, área de transferência, imagens de conversas, contas, itinerários, pedidos de entrega e muito mais.
+- **Ações nativas do sistema e dos aplicativos da fabricante**: chama APIs do Android e interfaces nativas para gerenciar eventos de calendário, alarmes, temporizadores, notas do sistema e controles do aparelho, enquanto executa tarefas entre aplicativos silenciosamente em uma **tela virtual** confiável em segundo plano.
+- **Assistente digital nativo e pontos de entrada do sistema**: defina o Eta como assistente digital padrão do Android para acordá-lo com o contexto da tela pelo botão de ligar (substituindo os antigos hooks Xposed para Breeno e Super XiaoAI), com Live Updates / Fluid Cloud do Android 16+, além de roteamento do botão de ligar (Eta ou Gemini) e o Circle to Search do Google em ROMs compatíveis.
+- **Runtime de agente completo e extensões**: implementa seu próprio Agent Runtime e Agent Loop, com Subagents em paralelo, tarefas agendadas, terminal PTY móvel e ambiente Linux, geração de imagens por IA, memória de longo prazo, Skills, MCP e companhia de personagens Tavern.
 
-支持自备 **API Key（BYOK）** 及 **Codex（ChatGPT）/ Grok 订阅登录**，模型由你自由选择。支持 **Android 14+** 设备，不限品牌，基础功能免 Root；Root 与 LSPosed 可进一步解锁后台虚拟屏、深层个人上下文与系统入口增强。
+Traga sua própria **chave de API (BYOK)** ou entre com uma **assinatura Codex (ChatGPT) / Grok** — você escolhe o modelo. Requer **Android 14+** em celulares de qualquer marca, com os recursos principais disponíveis sem root; Root e LSPosed desbloqueiam a tela virtual em segundo plano, o contexto pessoal profundo e os pontos de entrada da ROM.
 
-[下载 APK](https://github.com/Mangi-11/Eta/releases) · [使用场景](#你可以直接对-eta-说) · [核心能力](#核心能力) · [权限分层](#权限与设备支持) · [快速开始](#快速开始) · [为什么做 Eta](docs/WHY_ETA.md)
+[Baixar o APK](https://github.com/wanderwk/Eta/releases) · [Melhorias deste fork](#melhorias-deste-fork) · [Exemplos de uso](#exemplos-de-uso) · [Capacidades](#capacidades-principais) · [Permissões](#permissões-e-dispositivos) · [Primeiros passos](#primeiros-passos) · [Por que criei o Eta](docs/WHY_ETA_EN.md)
 
-## 你可以直接对 Eta 说
+## Melhorias deste fork
 
-- **电源键看屏问答与当前页代办** — *长按电源键直接针对当前屏幕提问，或让 Eta 原地帮你填表单信息、写外卖好评并提交等。*
-- **真机玩机与模块制作** — *“检查我这台手机当前的系统环境和配置，帮我写一个 Magisk 模块，打包好直接刷入。”*
-- **手机疑难杂症与排错分析** — *遇到异常耗电、通知不响、权限冲突或 App 闪退等手机疑难杂症，直接让 Eta 查系统状态、抓最近的 logcat 日志或分析安装包，快速定位并处理。*
-- **手机上自由 Vibe Coding** — *随时随地在完整 Linux 环境与 Android 自身 Root Shell 里写代码、建项目、拉仓库、跑测试，或在触控 PTY 终端里直接运行 Claude Code、Codex；开发 Android 应用或系统模块时，还能直接查看真机状态、系统底层并反编译系统组件，贴着真实环境开发调试。*
-- **打通小布记忆与个人数据** — *“翻一下我小布记忆里一键闪记或收藏的小红书攻略、抖音视频摘要、账单和机票订单，整理成下周出行计划写进日历，再定好出发当天的闹钟。”*
-- **后台静默跨应用办事** — *在新装或不常用的 App 里省去翻菜单的麻烦——例如“去机票软件里帮我找到换座位并选个靠窗位置，我在看视频别打扰我，到确认页再交给我”。*
-- **定时值守与多路调研** — *“每天早上 8 点整理昨天的通知和今日日程，有重要变化再提醒我；或者同时开几个 Subagent 并行调研资料。”*
-- **情感陪伴与角色互动** — *创建专属角色或导入酒馆（SillyTavern）角色卡，在世界书与独立剧情记忆中日常陪伴；结合手机里全方位的个人上下文，角色更懂你的日常，也能直接帮你查日程、定闹钟、操作手机。*
+Este fork adiciona ao Eta original:
 
-## 界面预览
+- **Interface 100% em português brasileiro** — todos os textos da interface traduzidos para pt-BR, disponível como opção de idioma nas configurações (além de inglês e chinês simplificado/tradicional).
+- **Bolha flutuante** sobre outros aplicativos, com painel rápido de ações próprias do Eta: **Perguntar**, **Marcar área**, **Copiar texto da tela** e **Abrir o Eta**. A bolha é arrastável, gruda na borda e fica discreta quando ociosa. Dois modos: **somente durante tarefas em segundo plano** (padrão — aparece com uma tarefa rodando e some ao terminar) ou **sempre ativa**.
+- **Marcar área** — ao ativar sobre outro aplicativo, a tela escurece e você arrasta para selecionar uma região; o Eta extrai e permite copiar os textos daquela área, recorta a imagem e permite perguntar ao Eta já com o texto e o recorte anexados.
+- **OCR offline (ML Kit)** — reconhecimento de texto no próprio aparelho para áreas marcadas em imagens, PDFs e jogos, sem depender de internet nem gastar tokens do modelo.
+- **Traduzir tela** — tradução da tela ou da área marcada para português, direto no painel de resultado.
+- **Gestos na bolha** — toque duplo abre direto o Marcar área; deslize rápido abre/fecha o painel rápido.
+- **Tile nas configurações rápidas e widget na tela inicial** — chame o Eta e ligue/desligue a bolha pela cortina de notificações ou pela tela inicial, sem abrir o aplicativo.
+- **Economia de bateria** — tarefas agendadas pausam automaticamente com a bateria baixa e fora da tomada, com limiar de bateria ajustável.
+- **Tudo com liga/desliga nas configurações** — cada uma dessas opções pode ser ativada ou desativada a qualquer momento nas configurações do assistente flutuante.
+- **Compilação release oficial via GitHub Actions** — o APK release é gerado pelo workflow deste fork (veja [Compilação e download](#compilação-e-download)).
 
-| 原生电源键全局唤醒 | 后台虚拟屏运行 | 虚拟屏实时预览与接管 |
+## Exemplos de uso
+
+- **Perguntas sobre a tela e ações no lugar pelo botão de ligar** — *Segure o botão de ligar para perguntar direto sobre o que está na tela, ou peça para o Eta preencher formulários, escrever e enviar avaliações de entrega e resolver outras tarefas no aplicativo atual.*
+- **Mexer no Android e módulos Magisk** — *"Inspecione as propriedades e arquivos de configuração atuais do meu celular, escreva um módulo Magisk sob medida para este aparelho, empacote e instale direto."*
+- **Diagnóstico e depuração ao vivo do aparelho** — *Apareceu um problema estranho, como consumo de bateria, notificações sumindo, conflito de permissões ou um aplicativo fechando? Peça para o Eta inspecionar o estado do sistema, puxar logs recentes do logcat ou analisar o APK para encontrar e resolver a causa.*
+- **Vibe Coding direto no celular** — *Escreva código, compile projetos, clone repositórios e rode testes em qualquer lugar usando um ambiente Linux completo e o shell root do próprio Android, ou rode Claude Code e Codex no terminal PTY de toque; ao compilar aplicativos Android ou módulos de sistema, o agente pode inspecionar o estado do aparelho ao vivo, os internos do sistema e até descompilar componentes do sistema no próprio dispositivo.*
+- **Usar a Memória Xiaobu e dados pessoais** — *"Pegue meus guias salvos do Xiaohongshu, resumos de vídeos do Douyin, contas e passagens aéreas da Memória Xiaobu, monte o itinerário da semana que vem no meu calendário e coloque um alarme para a manhã da partida."*
+- **Tarefas entre aplicativos em silêncio, em segundo plano** — *Sem caçar menus em aplicativos desconhecidos ou pouco usados — por exemplo: "Abra o aplicativo da minha companhia aérea, ache a seleção de assento e escolha um lugar na janela enquanto continuo vendo meu vídeo; me passe o controle na tela de confirmação."*
+- **Resumos agendados e pesquisa em paralelo** — *"Todo dia às 8h, compile as notificações de ontem e a agenda de hoje e me avise se algo mudar — ou dispare vários Subagents para pesquisar em paralelo."*
+- **Companhia emocional e interpretação de personagens** — *Crie seu próprio personagem ou importe cartões do SillyTavern com worldbooks e memória de história isolada; com o contexto pessoal do seu celular, seu companheiro entende sua rotina e pode conferir sua agenda, colocar alarmes ou operar aplicativos diretamente.*
+
+## Veja em ação
+
+| Ativação nativa pelo botão de ligar | Tela virtual em segundo plano | Prévia ao vivo e assumir o controle |
 | :---: | :---: | :---: |
-| ![原生电源键全局唤醒](docs/Screenshots/assistant_wake.jpg) | ![后台虚拟屏运行](docs/Screenshots/virtual_display_capsule.jpg) | ![虚拟屏实时预览与接管](docs/Screenshots/virtual_display_preview.jpg) |
+| ![Ativação nativa pelo botão de ligar](docs/Screenshots/assistant_wake.jpg) | ![Tela virtual em segundo plano](docs/Screenshots/virtual_display_capsule.jpg) | ![Prévia ao vivo da tela virtual e assumir o controle](docs/Screenshots/virtual_display_preview.jpg) |
 
-| 全方位个人上下文 | 手机端 Vibe Coding | 触控 PTY 终端 |
+| Contexto pessoal completo | Vibe Coding no celular | Terminal PTY de toque |
 | :---: | :---: | :---: |
-| ![全方位个人上下文](docs/Screenshots/personal_context.jpg) | ![手机端 Vibe Coding](docs/Screenshots/vibe_coding.jpg) | ![触控 PTY 终端](docs/Screenshots/terminal_tui.jpg) |
+| ![Contexto pessoal completo](docs/Screenshots/personal_context.jpg) | ![Vibe Coding no celular](docs/Screenshots/vibe_coding.jpg) | ![Terminal PTY de toque](docs/Screenshots/terminal_tui.jpg) |
 
-| 设置 | 接管小布（历史演示） | 角色与情感陪伴 |
+| Configurações | Breeno assumido (legado) | Personagens e companhia |
 | :---: | :---: | :---: |
-| ![设置](docs/Screenshots/settings.jpg) | ![接管小布（历史演示）](docs/Screenshots/chat_breeno_analysis.jpg) | ![角色与情感陪伴](docs/Screenshots/characters.jpg) |
+| ![Configurações](docs/Screenshots/settings.jpg) | ![Breeno assumido (legado)](docs/Screenshots/chat_breeno_analysis.jpg) | ![Personagens e companhia](docs/Screenshots/characters.jpg) |
 
-## 核心能力
+## Capacidades principais
 
-### 系统级助手与个人生态
+### Assistente em nível de sistema e contexto pessoal
 
-- **全方位个人上下文**：按需检索通知历史、日历、位置、短信验证码、通话与通讯录、相册（文字 OCR 与画面搜图）、录音、剪贴板、健康汇总与聊天图片；ColorOS 上更直接打通**小布记忆**与 **ColorOS 聚合搜索服务（DMP）**，将平时一键闪记或收藏的小红书 / 抖音 / B站图文与视频摘要、随口记灵感、记忆合集、账单、行程、外卖快递、便签、录音摘要及收藏地点，全部开放给你自选的大模型调用。
-- **系统与一方原生操作**：直接调用 Android 与一方应用原生接口读写日历、管理闹钟与计时器、操作便签，并控制亮度、音量、勿扰、手电筒、Wi-Fi、蓝牙、热点、NFC、应用冻结等系统能力。
-- **原生数字助理与系统入口**：设为系统默认数字助理即可长按电源键带屏直唤（早期曾通过 Xposed 接管小布与超级小爱，现已演进为原生方案）；支持 Android 16+ 实时活动（Live Updates / 流体云 / 超级岛）、聊天长按语音输入（千问 / 豆包 / MiMo / DeepSeek）与多引擎播报；适配 ROM 支持长按电源键路由（唤起 Eta、Gemini 或系统默认助手，并自动校正默认助理）与解锁 Google 一圈即搜（手势条长按 / 双指识屏）。
-- **GUI 与后台虚拟屏**：结合无障碍与原图视觉跨应用操作；支持主屏原地接管，具备 Root 或 LSPosed 时跨应用任务默认在后台受信任虚拟屏静默运行，磁吸灵动浮窗内置实时微缩预览、贴边半隐与随时接管，到达收银台或二维码页时一键移交主屏。
+- **Contexto pessoal completo**: recupera histórico de notificações, calendário, localização, SMS e códigos de verificação, contatos, registro de chamadas, fotos (OCR e busca visual), gravações, área de transferência, resumos de saúde e imagens de conversas. No ColorOS, o Eta também se conecta diretamente à **Memória Xiaobu** e ao **Serviço de Busca Agregada do ColorOS (DMP)** — abrindo seus posts e resumos de vídeos salvos do Xiaohongshu / Douyin / Bilibili, notas de voz, coleções de memória, contas, itinerários, pedidos de entrega, notas, resumos de gravações e lugares salvos para qualquer modelo que você escolher.
+- **Ações nativas do sistema e dos aplicativos da fabricante**: chama diretamente APIs do Android e dos aplicativos da fabricante para gerenciar calendários, alarmes, temporizadores, notas do sistema e controles do aparelho (brilho, volume, Não Perturbe, lanterna, Wi-Fi, Bluetooth, ponto de acesso, NFC, congelamento de aplicativos etc.).
+- **Assistente digital nativo e pontos de entrada**: defina o Eta como assistente digital padrão do Android para ativação pelo botão de ligar com contexto da tela (substituindo os antigos hooks Xposed para Breeno e Super XiaoAI); suporta Live Updates / Fluid Cloud / Super Island do Android 16+, reconhecimento de voz segurando para falar (Qwen / Doubao / MiMo / DeepSeek) e TTS com vários motores; ROMs compatíveis adicionam roteamento do botão de ligar (Eta, Gemini ou padrão da fabricante, com sincronização automática do assistente padrão) e o Circle to Search do Google (segurar a alça / pressionar com dois dedos).
+- **Interface gráfica e tela virtual em segundo plano**: combina acessibilidade e capturas de tela sem perda para controle entre aplicativos; opera no lugar, na tela principal, ou por padrão em uma tela virtual confiável e silenciosa em segundo plano com Root ou LSPosed, com uma sobreposição flutuante magnética que oferece prévia em miniatura ao vivo, recolhimento na borda e assumir o controle na hora ou passar para a tela principal com um toque.
 
-### 自主编排与移动工具箱
+### Orquestração autônoma e caixa de ferramentas móvel
 
-- **并发 Subagent**：在隔离上下文中并行派发多个子任务，支持只读沙箱、继承父对话缓存前缀的 `fork` 派生与跨轮次续接，可指定轻量快速模型并行检索与编码执行，并在聊天中实时检视或单独停止。
-- **定时任务**：支持单次、周期与 Cron 后台自动运行，支持仅在有变化时提醒或静默归档，对话中即可让 Eta 创建与管理。
-- **移动端终端、Linux 与 Vibe Coding**：具备与桌面端 Coding Agent 同样完整的读写文件、代码编辑、搜索与命令执行能力，搭配 Alpine / Debian 完整 Linux 环境（免 Root PRoot / Root chroot），可在手机上自由写代码、做项目；同时提供为移动触控设备独立重新设计实现的 PTY 控制台，可直接运行 Claude Code、Codex 等 TUI，并支持后台常驻任务与文件管理。
-- **网页浏览与 AI 生图**：提供网页搜索与可随时接管的内置浏览器；原生接入 Gemini、OpenAI、xAI、豆包、通义千问、硅基流动六大渠道文生图与图生图，聊天内直接出图并归档画廊。
+- **Subagents em paralelo**: despacha várias subtarefas ao mesmo tempo em contextos isolados — com suporte a sandbox somente leitura, clonagem `fork` que preserva o cache de prompt e retomada entre turnos — com um modelo trabalhador rápido e leve opcional para pesquisa e código em paralelo, além de inspeção ao vivo e controles individuais de parada no chat.
+- **Tarefas agendadas**: suporta execução em segundo plano única, recorrente e via Cron, com alertas só quando algo muda ou arquivamento silencioso — criáveis e gerenciáveis direto na conversa.
+- **Terminal móvel, Linux e Vibe Coding**: entrega capacidades completas de agente de código em nível de desktop — edição de arquivos, busca e execução de shell — apoiadas por um ambiente Linux Alpine / Debian completo (PRoot sem root ou chroot com root), para você escrever código e compilar projetos livremente no celular; inclui ainda um console PTY redesenhado e construído para dispositivos móveis de toque, que roda TUIs como Claude Code e Codex, além de daemons em segundo plano e gerenciamento de arquivos.
+- **Navegador web e geração de imagens por IA**: busca na web e um navegador embutido pronto para você assumir o controle; texto-para-imagem e edição de imagens nativos em 6 provedores (Gemini, OpenAI, xAI, Doubao, Qwen, SiliconFlow), com cartões no chat e galeria.
 
-### 模型、扩展与交互体验
+### Modelos, extensões e uso diário
 
-- **模型生态**：支持 OpenAI（Chat Completions / Responses）、Anthropic、Gemini（含 Google Cloud Vertex AI）协议；内置 12 家主流服务商，支持自定义服务、`models.dev` 目录导入及 **Codex（ChatGPT）/ Grok 订阅登录**。
-- **情感陪伴与酒馆生态**：支持创建角色并兼容酒馆（SillyTavern）生态，支持 PNG / JSON 角色卡导入导出、用户人设、内嵌世界书、独立剧情记忆与回复原位编辑重生成；角色会话同样可结合手机个人上下文并调用工具，兼顾情感陪伴与实际办事。
-- **记忆与扩展**：支持 `MEMORY.md` 长期记忆、GitHub / ZIP 安装 Skills 与 Streamable HTTP MCP 远程工具。
-- **日常体验**：支持运行中排队与实时插话（Steer）、对话分支、原生 LaTeX 数学公式渲染、基于 **Miuix** 的原生质感界面与简/繁/英三语界面。
+- **Ecossistema de modelos**: suporta os protocolos OpenAI (Chat Completions / Responses), Anthropic e Gemini (incluindo Google Cloud Vertex AI); inclui 12 provedores embutidos, endpoints personalizados, importação do catálogo `models.dev` e **login com assinatura Codex (ChatGPT) / Grok**.
+- **Companhia emocional e ecossistema Tavern**: crie personagens personalizados e mantenha compatibilidade com o ecossistema SillyTavern — com importação e exportação de cartões de personagem PNG / JSON, personas de usuário, worldbooks embutidos, memória de história isolada e edição/regeneração no lugar — ainda acessando o contexto pessoal e as ferramentas do seu celular.
+- **Memória e extensões**: memória de longo prazo local em `MEMORY.md`, Skills do GitHub ou de ZIP e ferramentas MCP remotas via Streamable HTTP.
+- **Acabamento nativo**: enfileiramento e direcionamento durante a execução, ramificação de conversas, renderização nativa de matemática em LaTeX, interface nativa **Miuix** e localização em português brasileiro, inglês e chinês simplificado/tradicional.
 
-## Eta 的定位
+## Onde o Eta se encaixa
 
-目前的手机端 AI 工具大致走向两个方向：
+A maioria das ferramentas móveis de IA hoje cai em dois campos:
 
-- **手机厂商预装的系统助手**拥有电源键入口、一方接口与私有数据生态，但模型和扩展能力相对封闭，通常绑定自家模型与预设场景。
-- **常见第三方移动 Agent**在模型自由度、Linux 沙盒、Skills 与标准系统权限上已经很成熟，但大多停留在通用接口与独立 App 形态，较少深入 Android 系统底层、厂商 ROM 生态与系统级入口。
+- **Assistentes pré-instalados das fabricantes** têm pontos de entrada nativos no botão de ligar, APIs próprias e dados privados no aparelho, mas continuam fechados — presos aos modelos da fabricante e a fluxos predefinidos.
+- **Agentes móveis de terceiros** já vão bem com modelos BYOK, sandboxes Linux, Skills e permissões padrão do sistema, mas a maioria continua sendo aplicativos isolados, construídos sobre interfaces genéricas — raramente chegando fundo nos internos do Android, nos ecossistemas das fabricantes ou nos pontos de entrada em nível de sistema.
 
-**Eta 试图把这两边打通**：一方面保留自由模型与完整 Agent 能力（并发 Subagent、定时任务、触控 PTY 终端与 Linux、AI 生图、Skills、MCP 与酒馆陪伴）；另一方面围绕 Android 系统服务、一方应用与厂商 ROM 做深度适配，将原生数字助理入口、后台受信任虚拟屏、全方位个人上下文与 Root 级真机控制真正接进同一个 Runtime。
+**O Eta quer unir os dois mundos**: juntando a liberdade de escolha de modelo e as capacidades completas de agente autônomo (Subagents em paralelo, tarefas agendadas, terminal PTY de toque e Linux, geração de imagens por IA, Skills, MCP e companhia de personagens Tavern) com integração profunda ao Android e à ROM — trazendo um ponto de entrada de assistente digital nativo, tela virtual confiável em segundo plano, contexto pessoal completo e controle do aparelho em nível root em um único runtime.
 
-> 想了解项目背后的思考、手机 AI 生态边界与长期愿景，欢迎阅读：[《为什么做 Eta》](docs/WHY_ETA.md)。
+> Leia a história completa por trás do Eta, os limites do ecossistema móvel de IA e nossa visão de longo prazo em **[Por que criei o Eta](docs/WHY_ETA_EN.md)** (em inglês).
 
-## 权限与设备支持
+## Permissões e dispositivos
 
-- **普通设备（免 Root）**：完整对话与模型、情感陪伴与酒馆角色卡、AI 生图、Subagent、定时任务、记忆 / Skills / MCP、网页与浏览器、普通终端与 PRoot Linux、日历 / 通知 / 位置 / 应用使用统计、主屏 GUI Agent、Eta 原生数字助理。
-- **Root 设备**：后台虚拟屏、系统开关与一方应用原生操作（闹钟管理 / 便签等）、应用管理、深层个人上下文（短信 / 通话 / 相册搜图 / 健康 / 聊天图片等）、Root Shell & chroot。
-- **LSPosed + 适配 ROM**：后台虚拟屏、ColorOS / HyperOS 电源键路由（唤起 Eta 或 Gemini）、小布记忆直连查询、解锁 Google 一圈即搜（手势条长按 / 双指识屏）。
+- **Aparelho padrão (sem root)**: chat e modelos completos, companhia emocional e cartões de personagem Tavern, geração de imagens por IA, Subagents, tarefas agendadas, memória / Skills / MCP, web e navegador, terminal padrão e Linux via PRoot, calendário / notificações / localização / uso de aplicativos, interface gráfica na tela principal e assistente digital nativo do Eta.
+- **Aparelho com root**: tela virtual em segundo plano, controles do sistema e ações nativas dos aplicativos da fabricante (gerenciamento de alarmes / notas), gerenciamento de aplicativos, contexto pessoal profundo (SMS / chamadas / busca no conteúdo de fotos / saúde / imagens de conversas) e shell root e chroot.
+- **LSPosed + ROM compatível**: tela virtual em segundo plano, roteamento do botão de ligar no ColorOS / HyperOS (Eta ou Gemini), acesso direto à Memória Xiaobu e Circle to Search do Google (segurar a alça / pressionar com dois dedos).
 
-完整权限与机型说明见 [设备支持与权限边界](docs/ROOTLESS_SUPPORT.md)。
+Veja [Suporte a dispositivos e permissões](docs/ROOTLESS_SUPPORT.md) para os detalhes completos (em chinês).
 
-## 快速开始
+## Primeiros passos
 
-1. 从 [Releases](https://github.com/Mangi-11/Eta/releases) 下载安装 APK，在「模型提供商」配置 API Key（或登录 Codex / Grok 订阅）并添加模型。
-2. 打开「权限管理」页面按需授予系统与工具权限，并在系统中为 Eta 开启自启动与后台锁定。
-3. （可选）进入「Linux 工具环境」安装发行版与常用工具。
-4. （可选，Root / LSPosed 设备）授予 Eta Root 权限，并在 LSPosed 管理器中激活 Eta 模块、勾选对应作用域后重启手机。
+1. Baixe e instale o APK das [Releases](https://github.com/wanderwk/Eta/releases), depois abra **Provedores de modelo** para configurar uma chave de API (ou entre com Codex / Grok) e adicione um modelo.
+2. Abra **Permissões** para conceder as permissões de que você precisa e, nas configurações do sistema, ative a inicialização automática e trave o Eta nos Recentes.
+3. *(Opcional)* Abra **Ambiente de ferramentas Linux** para instalar uma distribuição Linux e ferramentas comuns.
+4. *(Opcional, para aparelhos com Root / LSPosed)* Conceda acesso Root ao Eta, ative o módulo do Eta no LSPosed Manager, selecione os escopos necessários e reinicie o aparelho.
 
-> **隐私提示**：任务所需的上下文、图片与工具结果会发送至你配置的模型服务；敏感工具与 MCP 的原始结果不会写入本地聊天记录，并支持对话导出与整库备份迁移。
+> **Nota de privacidade**: o contexto das tarefas, imagens e saídas das ferramentas são enviados ao provedor de modelo que você configurou. Resultados brutos de ferramentas sensíveis e MCP ficam fora do histórico local do chat, e as conversas suportam exportação em Markdown e backup/restauração completos.
 
-## 更多文档
+## Compilação e download
 
-- [为什么做 Eta](docs/WHY_ETA.md)：项目初衷、手机 AI 生态观察与 Agentic OS 展望
-- [设备支持与权限边界](docs/ROOTLESS_SUPPORT.md)：免 Root / Root / LSPosed 能力范围与后台说明
-- [技术实现](docs/TECHNICAL.md)：设备工具、个人数据检索、浏览器、终端与系统集成
-- [Agent Runtime](docs/AGENT_RUNTIME.md)：Agent Loop、Provider、Steer、文件工具与断线恢复
-- [语音配置](docs/VOICE.md)：在线语音识别与语音播报配置
-- [角色功能](docs/CHARACTERS.md)：酒馆角色卡兼容、世界书与独立记忆
-- [HyperOS 系统入口](docs/HYPEROS_SYSTEM_ENTRY.md)：HyperOS 电源键与一圈即搜适配说明
-- [终端原生组件](docs/TERMINAL_NATIVE.md)：PTY 与 PRoot 原生组件构建方式
+A versão release oficial deste fork é compilada pelo **GitHub Actions**: a cada push na branch `main` (ou execução manual do workflow), o Actions compila somente o APK release (`:app:assembleRelease`) e o disponibiliza como artefato da execução, além das [Releases](https://github.com/wanderwk/Eta/releases) quando publicadas. Para baixar, abra a aba **Actions** deste repositório, entre na execução mais recente concluída e baixe o artefato do APK release (o download de artefatos exige login no GitHub).
 
-## 关于 PR 与贡献
+> **Aviso de assinatura**: sem os secrets fixos `ETA_RELEASE_*` configurados, cada compilação no Actions usa uma chave de assinatura efêmera gerada no próprio runner. Nesse caso, o APK release instala normalmente, mas **não instala por cima** de versões anteriores nem do Eta original, pois a assinatura muda a cada build. Para uma assinatura estável — e atualizações instalando por cima — configure os quatro secrets `ETA_RELEASE_*` conforme o guia em [.github/RELEASING.md](.github/RELEASING.md).
 
-本项目已关闭外部 PR，只接受协作者提交。
+## Documentação
 
-AI 时代下，处理外部 PR 变得比以往更加困难：大量由 AI 生成的 PR 中，模型能力与提交者水平参差不齐，容易混入不少 AI slop。加上处理流程繁琐，不仅要来回沟通、对齐项目架构，还要自己 Review 代码、跑测试验证——实在太累了，成本远高于拿到 Issue 后直接在内部用 AI 实现，还不如自己写。
+*(Os documentos de implementação abaixo estão em chinês, salvo indicação contrária.)*
 
-新功能需求、问题反馈或功能贡献，欢迎直接在 [Issues](https://github.com/Mangi-11/Eta/issues) 及评论区提交你的思路或 **Prompt**，方便 AI 直接读取上下文完成实现。谢谢大家的理解与支持！
+- [Por que criei o Eta](docs/WHY_ETA_EN.md) — Motivação, observações sobre o ecossistema móvel de IA e visão de Agentic OS *(em inglês)*
+- [Suporte a dispositivos e permissões](docs/ROOTLESS_SUPPORT.md) — Escopo sem root / com root / LSPosed e limites em segundo plano
+- [Implementação técnica](docs/TECHNICAL.md) — Ferramentas de dispositivo, recuperação de dados pessoais, navegador, terminal e integração com o sistema
+- [Agent Runtime](docs/AGENT_RUNTIME.md) — Loop do agente, provedores, direcionamento, ferramentas de arquivo e recuperação
+- [Configuração de voz](docs/VOICE.md) — Configuração de reconhecimento e síntese de voz online
+- [Personagens](docs/CHARACTERS.md) — Compatibilidade com cartões Tavern, worldbooks e memória de história
+- [Entrada de sistema no HyperOS](docs/HYPEROS_SYSTEM_ENTRY.md) — Roteamento do botão de ligar e Circle to Search no HyperOS
+- [Componentes nativos do terminal](docs/TERMINAL_NATIVE.md) — Compilação dos componentes PTY e PRoot embutidos
 
-## Star History
+## Pull requests e contribuições
 
-<p align="center">
-  <a href="https://www.star-history.com/#Mangi-11/Eta&Date">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Mangi-11/Eta&type=Date&theme=dark">
-      <img src="https://api.star-history.com/svg?repos=Mangi-11/Eta&type=Date" alt="Eta Star History" width="800">
-    </picture>
-  </a>
-</p>
+Pull requests externos estão fechados no projeto original; somente commits de colaboradores são aceitos.
 
-## 参考与致谢
+Na era da IA, lidar com PRs externos ficou mais difícil do que antes: entre os muitos PRs gerados por IA, as capacidades dos modelos e o nível dos contribuidores variam muito, e é fácil deixar passar código de baixa qualidade gerado por IA. Somando um fluxo tedioso — alinhar a arquitetura, ir e voltar em discussões e ainda ter que revisar o código e testar por conta própria —, é exaustivo e custa bem mais do que implementar uma issue internamente com IA. É mais fácil escrevermos nós mesmos.
 
-- [Pi Coding Agent](https://github.com/earendil-works/pi)：Eta Agent Runtime 的核心参考，包括 Agent Loop、Tool Calling、steering 与 transcript 状态管理。
-- [OmniBot](https://github.com/omnimind-ai/OmniBot)：Android AI Agent 方向的参考项目。
-- [libxposed API](https://github.com/libxposed/api)：现代 Xposed API。
-- [Miuix](https://github.com/compose-miuix-ui/miuix)：UI 组件库。
+Para pedidos de recursos, relatos de bugs ou contribuições ao projeto original, compartilhe suas ideias ou **prompts** direto nas [Issues](https://github.com/Mangi-11/Eta/issues) e nos comentários, para a IA ler o contexto e implementar diretamente. Obrigado pela compreensão e pelo apoio!
 
-## 许可证
+## Referências e agradecimentos
+
+- [Pi Coding Agent](https://github.com/earendil-works/pi): a principal referência para o runtime de agente do Eta, incluindo o loop do agente, chamadas de ferramentas, direcionamento e gerenciamento de estado das transcrições.
+- [OmniBot](https://github.com/omnimind-ai/OmniBot): um projeto de referência para agentes de IA no Android.
+- [libxposed API](https://github.com/libxposed/api): a API Xposed moderna.
+- [Miuix](https://github.com/compose-miuix-ui/miuix): biblioteca de componentes de interface.
+
+## Licença
 
 Copyright © 2026 [蛮吉 (Mangi-11)](https://github.com/Mangi-11)
 
-本项目基于 GPL-3.0 开源，详情请参阅 [LICENSE](LICENSE)。
+Este projeto é de código aberto sob a GPL-3.0; veja [LICENSE](LICENSE) para detalhes.
 
-<sub>社区：<a href="https://linux.do">LINUX DO</a></sub>
+<sub>Comunidade do projeto original: <a href="https://linux.do">LINUX DO</a></sub>
