@@ -28,7 +28,7 @@ include(":app")
 // Fork pt-BR: publica a causa da falha como anotacao do GitHub Actions,
 // ja que os logs completos exigem acesso admin ao repositorio.
 gradle.buildFinished {
-    val failure = result.failure
+    val failure = it.failure
     if (failure != null) {
         var current: Throwable? = failure
         var depth = 0
