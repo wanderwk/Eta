@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <!-- Backends -->
+    <string name="imagegen_backend_gemini">Google Gemini (Nano Banana)</string>
+    <string name="imagegen_backend_openai">OpenAI e compatível</string>
+    <string name="imagegen_backend_xai">xAI (Grok Imagine)</string>
+    <string name="imagegen_backend_doubao">Doubao (Volcengine Ark Seedream)</string>
+    <string name="imagegen_backend_qwen">Qwen (Alibaba Cloud Bailian Qwen-Image)</string>
+    <string name="imagegen_backend_siliconflow">SiliconFlow</string>
+
+    <string name="imagegen_backend_short_gemini">Gemini</string>
+    <string name="imagegen_backend_short_openai">OpenAI compatível</string>
+    <string name="imagegen_backend_short_xai">xAI Grok</string>
+    <string name="imagegen_backend_short_doubao">Doubao Seedream</string>
+    <string name="imagegen_backend_short_qwen">Qwen-Image</string>
+    <string name="imagegen_backend_short_siliconflow">SiliconFlow</string>
+
+    <!-- Proporções -->
+    <string name="imagegen_aspect_ratio_auto">Automática</string>
+    <string name="imagegen_aspect_ratio_1_1">1:1 Quadrado</string>
+    <string name="imagegen_aspect_ratio_16_9">16:9 Paisagem</string>
+    <string name="imagegen_aspect_ratio_9_16">9:16 Retrato</string>
+    <string name="imagegen_aspect_ratio_4_3">4:3 Horizontal</string>
+    <string name="imagegen_aspect_ratio_3_4">3:4 Vertical</string>
+    <string name="imagegen_aspect_ratio_3_2">3:2 Paisagem de câmera</string>
+    <string name="imagegen_aspect_ratio_2_3">2:3 Retrato de pôster</string>
+
+    <!-- Resoluções -->
+    <string name="imagegen_resolution_1k">1K Padrão</string>
+    <string name="imagegen_resolution_2k">2K HD</string>
+    <string name="imagegen_resolution_4k">4K Ultra HD</string>
+
+    <!-- Predefinições de modelo -->
+    <string name="imagegen_preset_custom_model">ID do modelo personalizado</string>
+    <string name="imagegen_preset_label_kolors">Kolors</string>
+    <string name="imagegen_preset_note_gemini_nano_banana_2_1">Recomendado · 1K/2K/4K e consistência entre várias imagens</string>
+    <string name="imagegen_preset_note_gemini_3_1_flash_lite">Ultrarrápido e econômico · Somente 1K</string>
+    <string name="imagegen_preset_note_gemini_3_1_flash">1K–4K e várias imagens de referência</string>
+    <string name="imagegen_preset_note_gemini_3_pro">Tipografia profissional e raciocínio para instruções complexas</string>
+    <string name="imagegen_preset_note_gemini_2_5_flash">Modelo clássico com resolução fixa</string>
+    <string name="imagegen_preset_note_gpt_2_6_flare">Geração rápida e de alta qualidade da OpenAI</string>
+    <string name="imagegen_preset_note_gpt_2_6_sunburst">Edição detalhada e alta fidelidade</string>
+    <string name="imagegen_preset_note_gpt_2_5_flare">Modelo rápido e versátil OpenAI 2.5</string>
+    <string name="imagegen_preset_note_gpt_2_5_sunburst">Edição detalhada OpenAI 2.5</string>
+    <string name="imagegen_preset_note_gpt_1_5">Versão amplamente compatível</string>
+    <string name="imagegen_preset_note_xai_grok_2_0">Geração e edição xAI com até 5 referências</string>
+    <string name="imagegen_preset_note_doubao_5_5">Modelo principal mais recente · Fotorrealismo 1K/2K e transparência nativa</string>
+    <string name="imagegen_preset_note_doubao_5_0_pro">Edição precisa 1K/2K e detalhes ricos</string>
+    <string name="imagegen_preset_note_doubao_5_0_flash">Geração rápida 1K/2K</string>
+    <string name="imagegen_preset_note_doubao_5_0_lite">Suporta saída em alta resolução 2K/4K</string>
+    <string name="imagegen_preset_note_doubao_4_5">Alta qualidade clássica 2K/4K</string>
+    <string name="imagegen_preset_note_qwen_2_0_pro">Recomendado · Excelente tipografia em chinês e realismo</string>
+    <string name="imagegen_preset_note_qwen_2_0">Edição rápida · Equilíbrio entre velocidade e qualidade</string>
+    <string name="imagegen_preset_note_sf_qwen_image">SiliconFlow · Excelente no geral e renderização em chinês</string>
+    <string name="imagegen_preset_note_sf_qwen_edit">SiliconFlow · Suporta edição de imagem para imagem</string>
+    <string name="imagegen_preset_note_sf_kolors">SiliconFlow · Texto para imagem com bom custo-benefício</string>
+    <string name="imagegen_preset_note_sf_flux_schnell">SiliconFlow · Texto para imagem ultrarrápido</string>
+
+    <!-- Tela de configurações -->
+    <string name="imagegen_enable_title">Ativar geração de imagens por IA</string>
+    <string name="imagegen_enable_summary">Quando ativado, qualquer modelo de chat pode chamar automaticamente ferramentas de geração e edição de imagens, mostrando as imagens geradas diretamente na conversa.</string>
+    <string name="imagegen_section_service">Serviço de imagens</string>
+    <string name="imagegen_provider_channel">Provedor</string>
+    <string name="imagegen_credential_source">Origem da chave de API</string>
+    <string name="imagegen_link_auto_match">Vincular automaticamente a um provedor existente</string>
+    <string name="imagegen_link_provider_no_key">%1$s (Sem chave de API)</string>
+    <string name="imagegen_link_standalone">Inserir chave de API própria</string>
+    <string name="imagegen_model_presets">Predefinições de modelo</string>
+    <string name="imagegen_official_default">Padrão oficial</string>
+    <string name="imagegen_linked_provider_footer_with_url">Reutilizando a chave de API e o endpoint (%2$s) de “%1$s”. Para especificar outra URL ou região, altere “Origem da chave de API” para “Inserir chave de API própria”.</string>
+    <string name="imagegen_linked_provider_footer">Usando a chave de API e a URL de “%1$s”.</string>
+    <string name="imagegen_section_connection">Conexão e modelo</string>
+    <string name="imagegen_field_model_id">ID do modelo</string>
+    <string name="imagegen_field_model_or_endpoint_id">ID do modelo ou ID do endpoint</string>
+    <string name="imagegen_gemini_platform">Plataforma</string>
+    <string name="imagegen_gemini_endpoint_ai_studio">Google AI Studio (Interactions API)</string>
+    <string name="imagegen_gemini_endpoint_vertex">Google Cloud Vertex AI</string>
+    <string name="imagegen_field_base_url_optional">URL do endpoint (deixe em branco para o padrão oficial)</string>
+    <string name="imagegen_field_vertex_project">Projeto Vertex (deixe em branco para o modo Express)</string>
+    <string name="imagegen_field_vertex_project_placeholder">Deixe em branco para usar o endpoint global oficial Express</string>
+    <string name="imagegen_field_vertex_location">Localização do Vertex</string>
+    <string name="imagegen_field_vertex_location_default">Localização do Vertex (padrão: global)</string>
+    <string name="imagegen_field_openai_base_url">URL base (OpenAI ou intermediário compatível)</string>
+    <string name="imagegen_field_xai_base_url">URL base do xAI</string>
+    <string name="imagegen_field_doubao_base_url">URL base do Volcengine Ark</string>
+    <string name="imagegen_qwen_region">Região do Bailian</string>
+    <string name="imagegen_qwen_region_beijing">China Norte 2 (Pequim)</string>
+    <string name="imagegen_qwen_region_singapore">Singapura (Internacional)</string>
+    <string name="imagegen_field_qwen_base_url">Domínio personalizado do espaço de trabalho (opcional; deixe em branco para o padrão regional)</string>
+    <string name="imagegen_field_siliconflow_base_url">URL base do SiliconFlow</string>
+    <string name="imagegen_field_api_key">Chave de API</string>
+    <string name="imagegen_toggle_api_key_visibility">Mostrar ou ocultar a chave de API</string>
+    <string name="imagegen_section_defaults">Preferências padrão</string>
+    <string name="imagegen_default_aspect_ratio">Proporção</string>
+    <string name="imagegen_default_quality_tier">Qualidade</string>
+    <string name="imagegen_default_resolution">Resolução</string>
+    <string name="imagegen_quality_standard_auto">Padrão (Auto)</string>
+    <string name="imagegen_quality_high">Alta qualidade (High)</string>
+    <string name="imagegen_resolution_fixed_by_model">%1$s (fixa pelo modelo)</string>
+    <string name="imagegen_doubao_watermark_title">Adicionar marca d\'água de IA</string>
+    <string name="imagegen_doubao_watermark_summary">Adiciona uma marca d\'água no canto inferior direito</string>
+    <string name="imagegen_qwen_prompt_extend_title">Melhoria inteligente do prompt</string>
+    <string name="imagegen_qwen_prompt_extend_summary">Enriquece automaticamente os detalhes do prompt</string>
+    <string name="imagegen_qwen_watermark_title">Adicionar marca d\'água do Qwen-Image</string>
+    <string name="imagegen_default_off">Desativado por padrão</string>
+    <string name="imagegen_action_test">Testar geração</string>
+    <string name="imagegen_action_testing">Gerando…</string>
+    <string name="imagegen_action_save_config">Salvar configurações</string>
+    <string name="imagegen_action_saving">Salvando…</string>
+    <string name="imagegen_section_local_images">Imagens locais</string>
+    <string name="imagegen_open_gallery">Imagens geradas</string>
+    <string name="imagegen_gallery_summary_empty">Nenhuma imagem local ainda</string>
+    <plurals name="imagegen_gallery_summary_count">
+        <item quantity="one">%1$d imagem · %2$s</item>
+        <item quantity="other">%1$d imagens · %2$s</item>
+    </plurals>
+    <string name="imagegen_test_preview_desc">Pré-visualização do teste de geração</string>
+    <string name="imagegen_test_preview_title">Teste concluído, toque para ver a imagem completa</string>
+    <string name="imagegen_test_saved_prompt">Teste de conectividade · Gato laranja com cachecol azul</string>
+
+    <!-- Status e erros de armazenamento das configurações -->
+    <string name="imagegen_status_saved_enabled">Configurações salvas e geração de imagens por IA ativada</string>
+    <string name="imagegen_status_saved">Configurações salvas</string>
+    <string name="imagegen_status_test_success">Teste concluído (%1$d×%2$d)</string>
+    <string name="imagegen_error_decrypt_failed">Não foi possível descriptografar as chaves de API próprias salvas. Insira novamente e salve se estiver usando o modo com chave própria.</string>
+    <string name="imagegen_error_enable_requires_api_key">Insira uma chave de API ou vincule um provedor existente primeiro</string>
+    <string name="imagegen_error_model_id_empty">O ID do modelo não pode ficar vazio.</string>
+    <string name="imagegen_error_save_failed">Falha ao salvar.</string>
+    <string name="imagegen_error_test_requires_api_key">Insira uma chave de API ou vincule um provedor existente antes de testar</string>
+    <string name="imagegen_error_test_failed">Falha no teste: %1$s</string>
+
+    <!-- Tela da galeria -->
+    <string name="imagegen_action_clear">Limpar</string>
+    <string name="imagegen_gallery_clear_all_desc">Limpar tudo</string>
+    <string name="imagegen_gallery_clear_title">Limpar imagens geradas</string>
+    <plurals name="imagegen_gallery_clear_message">
+        <item quantity="one">Excluir %1$d imagem em cache local (cerca de %2$s)? As imagens já salvas na galeria do sistema não serão afetadas.</item>
+        <item quantity="other">Excluir %1$d imagens em cache local (cerca de %2$s)? As imagens já salvas na galeria do sistema não serão afetadas.</item>
+    </plurals>
+    <string name="imagegen_gallery_delete_title">Excluir esta imagem</string>
+    <string name="imagegen_gallery_delete_message">Após a exclusão, esta imagem original local não poderá mais ser carregada no histórico de conversas.</string>
+    <string name="imagegen_gallery_deleted">Excluída</string>
+    <string name="imagegen_gallery_delete_failed">Falha ao excluir. Tente novamente</string>
+    <plurals name="imagegen_gallery_cleared">
+        <item quantity="one">%1$d imagem local removida</item>
+        <item quantity="other">%1$d imagens locais removidas</item>
+    </plurals>
+    <string name="imagegen_gallery_nothing_to_clear">Nenhuma imagem para limpar</string>
+    <string name="imagegen_gallery_empty_title">Nenhuma imagem gerada ainda</string>
+    <string name="imagegen_gallery_empty_summary">Ative a geração de imagens por IA e peça ao Eta para desenhar no chat para salvar imagens aqui automaticamente.</string>
+    <plurals name="imagegen_gallery_header_summary">
+        <item quantity="one">%1$d imagem · %2$s em uso (toque para ver, salvar ou compartilhar)</item>
+        <item quantity="other">%1$d imagens · %2$s em uso (toque para ver, salvar ou compartilhar)</item>
+    </plurals>
+    <string name="imagegen_generated_image_desc">Imagem gerada por IA</string>
+    <string name="imagegen_gallery_delete_image_desc">Excluir imagem</string>
+    <string name="imagegen_gallery_no_prompt">Nenhum prompt registrado</string>
+
+    <!-- Cartão de mensagem do chat -->
+    <string name="imagegen_card_completed">Geração de imagem concluída</string>
+    <string name="imagegen_card_failed">Falha na geração de imagem</string>
+    <string name="imagegen_card_generating">Gerando imagem</string>
+    <string name="imagegen_card_generating_multiple">Gerando %1$d imagens</string>
+    <string name="imagegen_card_editing">Editando imagem</string>
+    <string name="imagegen_card_editing_multiple">Editando %1$d imagens</string>
+    <string name="imagegen_card_elapsed_seconds">Tempo decorrido: %1$ds</string>
+    <string name="imagegen_card_please_wait">Aguarde…</string>
+    <string name="imagegen_card_saving">Salvando</string>
+    <string name="imagegen_card_save_all">Salvar tudo</string>
+    <string name="imagegen_card_saved_single">Salva na galeria (Pictures/Eta)</string>
+    <string name="imagegen_card_saved_multiple">%1$d imagens salvas na galeria</string>
+    <string name="imagegen_card_save_failed">Falha ao salvar. Tente novamente</string>
+    <string name="imagegen_card_action_share">Compartilhar</string>
+    <string name="imagegen_card_share_failed">Falha ao compartilhar</string>
+    <string name="imagegen_card_action_edit">Editar</string>
+    <string name="imagegen_card_edit_loaded_hint">Anexada ao campo de entrada. Descreva as alterações desejadas.</string>
+    <string name="imagegen_card_prompt_label">Prompt</string>
+    <string name="imagegen_card_image_missing">A imagem local foi removida</string>
+
+    <!-- Erros de repositório e armazenamento -->
+    <string name="imagegen_error_credentials_unavailable">As credenciais de geração de imagens por IA estão temporariamente indisponíveis. Insira novamente e salve.</string>
+    <string name="imagegen_error_credentials_save_failed">Falha ao salvar as credenciais de geração de imagens por IA</string>
+    <string name="imagegen_error_url_empty">A URL do endpoint não pode ficar vazia</string>
+    <string name="imagegen_error_url_invalid">Formato de URL do endpoint inválido</string>
+    <string name="imagegen_error_url_missing_scheme">Falta o esquema na URL do endpoint (https://)</string>
+    <string name="imagegen_error_url_missing_host">Falta um nome de host válido na URL do endpoint</string>
+    <string name="imagegen_error_url_https_required">Endpoints públicos com chave de API devem usar HTTPS</string>
+    <string name="imagegen_store_error_publish_failed">Falha na publicação atômica da imagem gerada: %1$s</string>
+    <string name="imagegen_store_error_save_local_failed">Falha ao salvar a imagem gerada localmente</string>
+    <string name="imagegen_store_error_read_image_failed">Não foi possível ler os dados da imagem</string>
+    <string name="imagegen_store_error_gallery_write_failed">Não foi possível gravar na galeria do sistema</string>
+    <string name="imagegen_store_error_gallery_stream_failed">Não foi possível abrir o fluxo de saída da galeria</string>
+    <string name="imagegen_store_error_gallery_publish_failed">Falha ao atualizar o status de publicação na galeria</string>
+    <string name="imagegen_store_error_share_prepare_failed">Não foi possível preparar a imagem para compartilhamento</string>
+    <string name="imagegen_share_chooser_title">Compartilhar imagem</string>
+
+    <!-- Rótulos e erros do cliente -->
+    <string name="imagegen_client_label_openai">Imagem OpenAI</string>
+    <string name="imagegen_client_label_siliconflow">Imagem SiliconFlow</string>
+    <string name="imagegen_client_label_doubao">Doubao Seedream</string>
+    <string name="imagegen_client_label_qwen">Qwen-Image</string>
+    <string name="imagegen_error_missing_api_key">Nenhuma chave de API de geração de imagens configurada. Abra Configurações → Geração de imagens para definir uma ou vincular um provedor.</string>
+    <string name="imagegen_error_missing_model">O ID do modelo de imagem não está configurado. Verifique as configurações do modelo em Configurações → Geração de imagens por IA.</string>
+    <string name="imagegen_error_empty_prompt">O prompt da imagem não pode ficar vazio</string>
+    <string name="imagegen_error_edit_unsupported">O modelo atual (%1$s) não suporta edição de imagens. Troque para um modelo que suporte edição.</string>
+    <string name="imagegen_error_too_many_reference_images">O modelo atual (%1$s) suporta até %2$d imagens de referência, mas %3$d foram fornecidas.</string>
+    <string name="imagegen_error_gemini_empty_output">O Gemini não retornou dados de imagem. Verifique se o modelo suporta geração de imagens ou ajuste o prompt.</string>
+    <string name="imagegen_error_missing_image_array">A resposta não incluiu um array de imagens (data / images)</string>
+    <string name="imagegen_error_empty_output">A API de imagens não retornou imagens válidas</string>
+    <string name="imagegen_error_qwen_failed">Falha na geração de imagem do Qwen (%1$s)</string>
+    <string name="imagegen_error_qwen_missing_choices">A API do Qwen não retornou output.choices</string>
+    <string name="imagegen_error_qwen_missing_image_url">A API do Qwen não retornou uma URL de imagem válida</string>
+    <string name="imagegen_error_redirect_blocked">%1$s retornou um redirecionamento (HTTP %2$d), que foi bloqueado para segurança das credenciais. Verifique se a URL base está correta.</string>
+    <string name="imagegen_error_empty_body">%1$s retornou uma resposta vazia</string>
+    <string name="imagegen_error_network">Falha na solicitação para %1$s: erro de rede ou tempo esgotado</string>
+    <string name="imagegen_error_download_http">Falha ao baixar a imagem gerada (HTTP %1$d)</string>
+    <string name="imagegen_error_image_too_large">A imagem gerada é grande demais e excede o limite do cache local</string>
+    <string name="imagegen_error_download_empty">A imagem baixada está vazia</string>
+    <string name="imagegen_error_download_network">Erro de rede ao baixar a imagem gerada</string>
+    <string name="imagegen_error_invalid_reference_image">O arquivo de referência não é um formato de imagem válido e foi rejeitado</string>
+    <string name="imagegen_error_reference_decode_failed">Falha ao decodificar a imagem de referência para edição</string>
+    <string name="imagegen_error_response_too_large">A resposta do servidor é grande demais e excede o limite local de segurança</string>
+    <string name="imagegen_error_batch_too_large">O tamanho total das imagens geradas excede o limite seguro de memória. Reduza a quantidade ou a resolução.</string>
+    <string name="imagegen_http_error_bad_request">Parâmetros da solicitação, especificações do modelo ou conteúdo do prompt não são suportados</string>
+    <string name="imagegen_http_error_unauthorized">Chave de API inválida ou não autorizada</string>
+    <string name="imagegen_http_error_forbidden">Sem permissão para acessar este modelo de imagem ou privilégios de conta insuficientes</string>
+    <string name="imagegen_http_error_not_found">ID do modelo ou caminho do endpoint não encontrado</string>
+    <string name="imagegen_http_error_rate_limit">Solicitações demais ou cota esgotada. Tente novamente mais tarde</string>
+    <string name="imagegen_http_error_server">O serviço de imagens de origem está temporariamente indisponível. Tente novamente mais tarde</string>
+    <string name="imagegen_http_error_generic">O serviço retornou um erro</string>
+    <string name="imagegen_http_error_summary">Falha na solicitação para %1$s (HTTP %2$d): %3$s</string>
+    <string name="imagegen_http_error_summary_with_code">Falha na solicitação para %1$s (HTTP %2$d / %3$s): %4$s</string>
+    <string name="imagegen_deprecation_gpt_image_1">A OpenAI descontinuou o gpt-image-1. Troque para gpt-image-2.6-flare, gpt-image-2.5-flare ou gpt-image-1.5.</string>
+</resources>
