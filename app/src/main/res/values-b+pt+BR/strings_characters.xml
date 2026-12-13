@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+  <string name="character_library_title">Roleplay</string>
+  <string name="character_library_search_hint">Buscar por nome ou tag</string>
+  <string name="character_library_empty_title">Nenhum personagem ainda</string>
+  <string name="character_library_empty_summary">Crie um personagem ou importe um card de personagem em PNG ou JSON para começar a conversar</string>
+  <string name="character_library_no_results_title">Nenhum personagem correspondente</string>
+  <string name="character_library_no_results_summary">Tente outra palavra-chave — a busca corresponde a nomes e tags</string>
+  <string name="character_library_section_mine">Meus</string>
+
+  <string name="character_action_create">Criar personagem</string>
+  <string name="character_action_new">Novo personagem</string>
+  <string name="character_action_edit">Editar personagem</string>
+  <string name="character_action_save">Salvar personagem</string>
+  <string name="character_action_import_card">Importar card de personagem</string>
+  <string name="character_action_restore_default">Restaurar personagem padrão</string>
+  <string name="character_action_change_avatar">Alterar avatar</string>
+  <string name="character_action_favorite">Favoritar</string>
+  <string name="character_action_unfavorite">Remover dos favoritos</string>
+  <string name="character_action_start_chat">Iniciar conversa</string>
+  <string name="character_action_duplicate">Duplicar personagem</string>
+  <string name="character_action_export_png">Exportar card de personagem em PNG</string>
+  <string name="character_action_export_json">Exportar card de personagem em JSON</string>
+  <string name="character_action_delete">Excluir personagem</string>
+
+  <string name="character_default_user_name">Usuário</string>
+  <string name="character_draft_default_name">Novo personagem</string>
+  <string name="character_export_default_basename">personagem</string>
+  <string name="character_duplicate_name">%1$s (cópia)</string>
+
+  <string name="character_detail_loading">Carregando personagem…</string>
+  <string name="character_detail_load_failed">Não foi possível carregar o personagem. Volte e tente novamente</string>
+  <string name="character_detail_creator_byline">Por %1$s</string>
+  <string name="character_detail_use_persona">Usar minha persona</string>
+  <string name="character_detail_edit_persona">Editar minha persona</string>
+  <string name="character_detail_section_manage">Gerenciar</string>
+  <string name="character_detail_memory_summary">Anotações sobre a história e o relacionamento compartilhadas entre as conversas com este personagem</string>
+  <string name="character_detail_compatibility_title">Notas de compatibilidade</string>
+  <plurals name="character_detail_compatibility_summary">
+    <item quantity="one">%1$d item tratado dentro do escopo de compatibilidade</item>
+    <item quantity="other">%1$d itens tratados dentro do escopo de compatibilidade</item>
+  </plurals>
+  <string name="character_delete_confirm_message">“%1$s” será removido da biblioteca, junto com sua imagem e memória da história. As conversas existentes serão mantidas. Essa ação não pode ser desfeita.</string>
+
+  <string name="character_section_description">Perfil do personagem</string>
+  <string name="character_section_greetings">Saudações</string>
+  <string name="character_section_prompts">Prompts</string>
+  <string name="character_section_credits">Créditos</string>
+
+  <string name="character_greeting_default">Saudação padrão</string>
+  <string name="character_greeting_numbered">Saudação %1$d</string>
+  <string name="character_greeting_selected">Selecionada</string>
+  <string name="character_greeting_empty">Nenhuma saudação predefinida — você inicia a conversa</string>
+  <string name="character_greeting_read_full">Ler texto completo</string>
+  <string name="character_greeting_remove">Remover saudação</string>
+  <string name="character_greeting_add_alternate">Adicionar saudação alternativa</string>
+
+  <string name="character_editor_loading">Carregando…</string>
+  <string name="character_editor_load_failed">Não foi possível carregar o personagem. Volte e tente novamente</string>
+  <string name="character_editor_processing">Processando…</string>
+  <string name="character_editor_advanced_title">Configurações avançadas</string>
+  <string name="character_editor_advanced_summary">Personalidade, cenário, diálogo de exemplo, prompts, créditos e worldbook</string>
+  <string name="character_editor_compatibility_note">Scripts de terceiros e interfaces de extensões em cards de personagem não são executados, e seus dados são preservados ao exportar.</string>
+
+  <string name="character_field_name">Nome</string>
+  <string name="character_field_description_label">Aparência, personalidade e histórico</string>
+  <string name="character_field_personality">Personalidade e estilo de fala</string>
+  <string name="character_field_scenario">Cenário</string>
+  <string name="character_field_example_messages">Diálogo de exemplo</string>
+  <string name="character_field_system_prompt">Prompt do sistema</string>
+  <string name="character_field_post_history_instructions">Instruções pós-histórico</string>
+  <string name="character_field_creator_notes">Notas do criador</string>
+  <string name="character_field_tags">Tags (uma por linha)</string>
+  <string name="character_field_creator">Criador</string>
+  <string name="character_field_version">Versão do personagem</string>
+
+  <string name="character_worldbook_section">Worldbook</string>
+  <string name="character_worldbook_embedded">Worldbook incorporado</string>
+  <plurals name="character_worldbook_entry_count">
+    <item quantity="one">%1$d entrada</item>
+    <item quantity="other">%1$d entradas</item>
+  </plurals>
+  <string name="character_worldbook_collapse">Recolher</string>
+  <string name="character_worldbook_expand_edit">Expandir para editar</string>
+  <string name="character_worldbook_summary_format">%1$s · %2$s</string>
+  <string name="character_worldbook_name_label">Nome do worldbook</string>
+  <string name="character_worldbook_scan_depth_label">Mensagens recentes para verificar (deixe em branco para o padrão)</string>
+  <string name="character_worldbook_token_budget_label">Orçamento de tokens (deixe em branco para automático)</string>
+  <string name="character_worldbook_recursive_title">Verificação recursiva</string>
+  <string name="character_worldbook_recursive_summary">Verificar as entradas correspondentes para acionar entradas relacionadas adicionais</string>
+  <string name="character_worldbook_entries_section">Entradas</string>
+  <string name="character_worldbook_entry_default_title">Entrada %1$d</string>
+  <string name="character_worldbook_entry_disabled">Desativada</string>
+  <string name="character_worldbook_entry_skipped">Ignorada: %1$s</string>
+  <string name="character_worldbook_entry_always_in_context">Sempre no contexto</string>
+  <string name="character_worldbook_entry_no_keys">Nenhuma palavra-chave de acionamento definida</string>
+  <string name="character_worldbook_add_entry">Adicionar entrada</string>
+  <string name="character_worldbook_entry_unsupported_notice">Esta entrada não está sendo usada para correspondência no momento: %1$s</string>
+  <string name="character_worldbook_field_content">Conteúdo</string>
+  <string name="character_worldbook_entry_title_label">Título da entrada</string>
+  <string name="character_worldbook_group_trigger">Acionamento</string>
+  <string name="character_worldbook_primary_keys_label">Palavras-chave principais (uma por linha)</string>
+  <string name="character_worldbook_secondary_keys_label">Palavras-chave secundárias (uma por linha)</string>
+  <string name="character_worldbook_selective_title">Exigir palavras-chave secundárias</string>
+  <string name="character_worldbook_group_insertion">Inserção</string>
+  <string name="character_worldbook_constant_title">Sempre ativa</string>
+  <string name="character_worldbook_before_char_title">Posicionar antes da definição do personagem</string>
+  <string name="character_worldbook_before_char_summary">Quando desativado, é posicionada após a definição do personagem</string>
+  <string name="character_worldbook_insertion_order_label">Ordem de inserção</string>
+  <string name="character_worldbook_remove_entry">Remover entrada</string>
+  <string name="character_list_separator_semicolon">"; "</string>
+  <string name="character_list_separator_comma">", "</string>
+
+  <string name="character_persona_title">Minha persona</string>
+  <string name="character_persona_entry_summary">Como os personagens se dirigem a você e qual é o seu papel na história</string>
+  <string name="character_persona_name_unset">Nome não definido</string>
+  <string name="character_persona_description_hint">Defina sua identidade na história. Você pode escolher se quer usá-la ao iniciar uma conversa; histórias existentes mantêm a persona com a qual começaram.</string>
+  <string name="character_persona_name_label">Nome</string>
+  <string name="character_persona_identity_label">Identidade e relacionamento</string>
+  <string name="character_persona_save">Salvar persona</string>
+
+  <string name="character_memory_title">Memória da história</string>
+  <string name="character_memory_description_hint">Registre eventos importantes, relacionamentos e promessas para este personagem. Compartilhado entre todas as conversas com este personagem e controlado pelo interruptor global de memória.</string>
+  <string name="character_memory_content_label">História e relacionamentos</string>
+  <string name="character_memory_reload">Recarregar</string>
+  <string name="character_memory_save">Salvar memória</string>
+
+  <string name="character_error_load_library">Falha ao carregar a biblioteca de personagens. Tente novamente</string>
+  <string name="character_error_load_detail">Falha ao carregar o personagem. Volte à biblioteca e tente novamente</string>
+  <string name="character_error_load_editor">Falha ao carregar o personagem. Tente novamente</string>
+  <string name="character_error_invalid_worldbook">Configurações de worldbook inválidas. Verifique a profundidade de verificação, o orçamento de tokens e a posição da entrada</string>
+  <string name="character_error_import_generic">Falha na importação. Verifique se o arquivo é um card de personagem válido em PNG ou JSON dentro do limite de tamanho</string>
+  <string name="character_error_name_required">Informe um nome para o personagem</string>
+  <string name="character_error_save">Falha ao salvar o personagem. Tente novamente</string>
+  <string name="character_error_duplicate">Falha ao duplicar o personagem. Tente novamente</string>
+  <string name="character_error_favorite">Falha ao atualizar o status de favorito. Tente novamente</string>
+  <string name="character_error_change_avatar">Falha ao alterar o avatar. Tente outra imagem</string>
+  <string name="character_error_restore_default">Falha ao restaurar o personagem padrão. Tente novamente</string>
+  <string name="character_error_delete">Falha ao excluir o personagem. Tente novamente</string>
+  <string name="character_error_export">Falha ao exportar o card de personagem. Tente novamente</string>
+  <string name="character_notice_exported">Card de personagem exportado</string>
+  <string name="character_error_start_conversation">Falha ao iniciar a conversa. Tente novamente</string>
+  <string name="character_error_load_persona">Falha ao carregar a persona. Tente novamente</string>
+  <string name="character_error_save_persona">Falha ao salvar a persona. Tente novamente</string>
+  <string name="character_error_load_memory">Falha ao carregar a memória da história. Tente novamente</string>
+  <string name="character_error_save_memory">Falha ao salvar a memória da história. Verifique o tamanho do conteúdo e tente novamente</string>
+  <string name="character_notice_memory_saved">Memória da história salva</string>
+  <string name="character_notice_memory_conflict">A memória da história foi atualizada por uma conversa. Seu rascunho foi preservado — copie o que precisar, recarregue, depois mescle e salve.</string>
+
+  <string name="character_import_error_v3_invalid">Os dados prioritários de personagem V3 neste PNG estão corrompidos e não houve retorno para V2. Baixe novamente o card de personagem original.</string>
+  <string name="character_import_error_metadata_missing">Este PNG não contém dados de card de personagem. Escolha a imagem original do card de personagem, em vez de uma captura de tela ou cópia compactada.</string>
+  <string name="character_import_error_invalid_json">Formato JSON de card de personagem inválido. Verifique se o arquivo está completo.</string>
+  <string name="character_import_error_too_large">O card de personagem excede o limite de tamanho. Simplifique o card ou escolha um arquivo menor.</string>
+  <string name="character_import_error_invalid_utf8">Codificação de texto inválida. É necessário um arquivo JSON codificado em UTF-8.</string>
+  <string name="character_import_error_unsupported_spec">Este formato de card de personagem não é compatível. Exporte-o como um card de personagem V2 ou V3 e tente novamente.</string>
+  <string name="character_import_error_invalid_png">O arquivo PNG está corrompido ou incompleto. Baixe novamente o card de personagem original.</string>
+  <string name="character_import_error_invalid_data">Campos do card de personagem inválidos. Verifique o nome, o texto, as saudações e os dados do worldbook incorporado.</string>
+
+  <string name="character_rewrite_incomplete">A regeneração não foi concluída; a resposta original foi mantida.</string>
+
+  <string name="character_repo_not_found">O personagem não existe mais</string>
+  <string name="character_repo_invalid_card_data">Dados do card de personagem inválidos</string>
+  <string name="character_repo_persona_name_length">O nome da persona deve ter de 1 a 256 caracteres</string>
+  <string name="character_repo_persona_too_large">A descrição da persona excede o limite de 1 MiB</string>
+  <string name="character_repo_invalid_avatar_path">Caminho da imagem do personagem inválido</string>
+  <string name="character_repo_invalid_id">ID do personagem inválido</string>
+  <string name="character_repo_avatar_must_be_png">A imagem do personagem deve ser um PNG</string>
+  <string name="character_repo_create_dir_failed">Não foi possível criar a pasta do personagem</string>
+  <string name="character_repo_avatar_too_large">A imagem excede o limite de 32 MiB</string>
+  <string name="character_repo_avatar_invalid_or_large">Não foi possível ler a imagem ou as dimensões são grandes demais</string>
+  <string name="character_repo_avatar_unreadable">Não foi possível ler a imagem</string>
+  <string name="character_repo_name_length">O nome do personagem deve ter de 1 a 512 caracteres</string>
+  <string name="character_repo_card_too_large">O arquivo do card de personagem excede o limite de 32 MiB</string>
+
+  <string name="character_backup_invalid_id">ID de personagem duplicado ou inválido no backup</string>
+  <string name="character_backup_name_too_long">O nome do personagem no backup é longo demais</string>
+  <string name="character_backup_invalid_assets">Recursos do personagem inválidos no backup</string>
+  <string name="character_backup_memory_too_large">A memória da história do personagem excede o limite de 1 MiB</string>
+  <string name="character_backup_invalid_avatar">Imagem do personagem inválida no backup</string>
+  <string name="character_backup_invalid_persona">Persona do usuário inválida no backup</string>
+  <string name="character_backup_invalid_binding_id">ID de conversa do personagem inválido no backup</string>
+  <string name="character_backup_binding_persona_too_large">Os dados da persona do personagem no backup são grandes demais</string>
+  <string name="character_backup_invalid_link">Link de mensagem inválido no backup</string>
+  <string name="character_backup_invalid_revision">Candidato de resposta ou seleção inválido no backup</string>
+  <string name="character_backup_invalid_rewrite_target">Destino de regeneração inválido no backup</string>
+
+  <string name="character_memory_invalid_id">ID de memória do personagem inválido</string>
+</resources>
