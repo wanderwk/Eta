@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="floating_bubble_gestures_content_description">Eta floating bubble. Tap for quick actions, double tap to mark an area, swipe sideways to show or hide quick actions</string>
+</resources>
