@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen mark: offline OCR (ML Kit bundled text recognition) -->
+    <string name="screen_mark_ocr_badge">Text recognized with OCR</string>
+    <string name="screen_mark_ocr_running">Recognizing text (OCR)…</string>
+
+    <!-- Screen mark: translate selected text to Portuguese (ML Kit Translate) -->
+    <string name="screen_mark_translate">Translate</string>
+    <string name="screen_mark_translate_detecting">Detecting language…</string>
+    <string name="screen_mark_translate_downloading">Downloading translation model (first time needs internet)…</string>
+    <string name="screen_mark_translate_running">Translating…</string>
+    <string name="screen_mark_translate_result_title">Translation (Portuguese)</string>
+    <string name="screen_mark_translate_copy">Copy translation</string>
+    <string name="screen_mark_translate_copied">Translation copied</string>
+    <string name="screen_mark_translate_already_portuguese">This text is already in Portuguese.</string>
+    <string name="screen_mark_translate_undetermined">Could not identify the language of this text.</string>
+    <string name="screen_mark_translate_model_failed">Could not download the translation model. Check your connection and try again.</string>
+    <string name="screen_mark_translate_failed">Translation failed. Try again.</string>
+</resources>

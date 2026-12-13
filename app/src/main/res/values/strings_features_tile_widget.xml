@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Quick Settings tile (EtaQuickSettingsTileService) -->
+    <string name="quick_settings_tile_label">Eta bubble</string>
+    <string name="quick_settings_tile_subtitle_on">On</string>
+    <string name="quick_settings_tile_subtitle_off">Off</string>
+    <string name="quick_settings_tile_subtitle_permission_needed">Overlay permission needed</string>
+
+    <!-- Home screen widget (EtaHomeWidgetProvider) -->
+    <string name="home_widget_label">Eta shortcuts</string>
+    <string name="home_widget_description">Ask Eta, mark a screen area, or turn the floating bubble on and off</string>
+    <string name="home_widget_title">Eta</string>
+    <string name="home_widget_action_ask">Ask</string>
+    <string name="home_widget_action_mark_area">Mark area</string>
+    <string name="home_widget_action_bubble_on">Bubble: On</string>
+    <string name="home_widget_action_bubble_off">Bubble: Off</string>
+</resources>

@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- List screen & health banner -->
+    <string name="scheduled_section_quick_start">Início rápido</string>
+    <string name="scheduled_empty_hint">As tarefas agendadas são executadas silenciosamente em segundo plano e só notificam você quando há algo que merece sua atenção. Você também pode pedir diretamente ao Eta no chat, por exemplo: \"Resuma as notificações importantes de hoje todas as noites às 22h.\"</string>
+    <string name="scheduled_section_all_tasks">Todas as tarefas · %1$d/%2$d ativadas</string>
+    <string name="scheduled_unnamed_task">Tarefa sem título</string>
+    <string name="scheduled_meta_next_run">Próxima: %1$s</string>
+    <string name="scheduled_status_running_background">Executando em segundo plano…</string>
+    <string name="scheduled_status_awaiting_first_run">Aguardando a primeira execução</string>
+    <string name="scheduled_status_paused">Pausada</string>
+    <string name="scheduled_status_currently_paused">Pausada no momento</string>
+    <string name="scheduled_toast_toggle_failed">Falha ao atualizar o interruptor da tarefa agendada</string>
+
+    <string name="scheduled_health_battery_title">Permitir bateria irrestrita em segundo plano</string>
+    <string name="scheduled_health_battery_summary">Permita atividade irrestrita em segundo plano para que o Doze do sistema não interrompa as tarefas.</string>
+    <string name="scheduled_health_battery_action">Abrir configurações</string>
+    <string name="scheduled_health_exact_alarm_title">Permissão de alarme exato não concedida</string>
+    <string name="scheduled_health_exact_alarm_summary">Conceda para execuções pontuais; caso contrário, as tarefas podem atrasar vários minutos.</string>
+    <string name="scheduled_health_exact_alarm_action">Permitir alarmes exatos</string>
+    <string name="scheduled_health_notification_title">As notificações estão desativadas</string>
+    <string name="scheduled_health_notification_summary">As tarefas agendadas continuarão sendo executadas em segundo plano, mas os resumos de resultados e alertas de falha não poderão ser entregues.</string>
+    <string name="scheduled_health_notification_action">Ativar notificações</string>
+
+    <!-- Detail screen -->
+    <string name="scheduled_detail_missing">Esta tarefa agendada não existe mais ou foi excluída.</string>
+    <string name="scheduled_detail_section_config">Prompt e configuração</string>
+    <string name="scheduled_field_model">Modelo</string>
+    <string name="scheduled_model_follow_default">Seguir o modelo padrão global</string>
+    <string name="scheduled_model_unavailable_fallback">Modelo indisponível (usando o padrão)</string>
+    <string name="scheduled_model_current_default">Padrão atual: %1$s</string>
+    <string name="scheduled_model_use_global_default">Usar o modelo padrão das configurações globais</string>
+    <string name="scheduled_model_follow_default_named">Seguir o padrão (%1$s)</string>
+    <string name="scheduled_detail_field_notify_session">Notificações e sessão</string>
+    <string name="scheduled_progress_badge_show">Mostrar progresso</string>
+    <string name="scheduled_progress_badge_show_full">Mostrar progresso da execução</string>
+    <string name="scheduled_progress_badge_silent">Execução silenciosa</string>
+    <string name="scheduled_session_badge_dedicated">Canal dedicado</string>
+    <string name="scheduled_session_badge_isolated">Arquivo isolado</string>
+    <string name="scheduled_detail_field_capabilities">Capacidades</string>
+    <string name="scheduled_detail_model_meta">Modelo: %1$s · %2$s · %3$s</string>
+    <string name="scheduled_detail_capabilities_meta">Capacidades: %1$s</string>
+    <string name="scheduled_detail_memo_title">Memo da tarefa</string>
+    <string name="scheduled_detail_memo_title_with_hint">Memo da tarefa (usado para comparação na próxima execução)</string>
+    <string name="scheduled_action_clear_memo">Limpar memo</string>
+    <string name="scheduled_action_clear">Limpar</string>
+    <string name="scheduled_detail_section_timeline">Histórico de execuções</string>
+    <string name="scheduled_detail_timeline_empty">Nenhuma execução ainda. Toque em \"Executar agora\" acima para testar esta tarefa.</string>
+    <string name="scheduled_action_delete_task">Excluir tarefa agendada</string>
+    <string name="scheduled_delete_dialog_message">Excluir \"%1$s\"? Os agendamentos futuros serão cancelados e o histórico de execuções será limpo. As conversas já importadas para o chat principal serão mantidas.</string>
+    <string name="scheduled_clear_memo_dialog_title">Limpar memo da tarefa</string>
+    <string name="scheduled_clear_memo_dialog_message">Após limpar, a próxima execução agendada não fará mais referência ao estado ou cursor registrado anteriormente.</string>
+    <string name="scheduled_next_run_prefix">Próxima execução: %1$s</string>
+    <string name="scheduled_detail_enable_schedule_title">Ativar agendamento</string>
+    <string name="scheduled_detail_enable_schedule_on_summary">Acorda e executa automaticamente em segundo plano conforme o agendamento acima</string>
+    <string name="scheduled_detail_enable_schedule_off_summary">Acionamentos automáticos pausados; você ainda pode executar manualmente a qualquer momento</string>
+    <string name="scheduled_timeline_tap_live">Toque para acompanhar o progresso ao vivo</string>
+    <string name="scheduled_timeline_tap_conversation">Toque para ver a conversa completa e continuar</string>
+    <string name="scheduled_toast_stopping">Parando a execução atual…</string>
+    <string name="scheduled_toast_manual_started">Execução de teste em segundo plano iniciada</string>
+    <string name="scheduled_toast_already_running">Esta tarefa já está em execução</string>
+    <string name="scheduled_toast_task_not_found">Tarefa não encontrada</string>
+    <string name="scheduled_toast_memo_cleared">Memo da tarefa limpo</string>
+    <string name="scheduled_toast_save_failed">Falha ao salvar a tarefa agendada</string>
+
+    <!-- Capabilities -->
+    <string name="scheduled_cap_none">Apenas raciocínio no chat</string>
+    <string name="scheduled_cap_short_browser">Web e navegador</string>
+    <string name="scheduled_cap_short_terminal">Terminal e arquivos</string>
+    <string name="scheduled_cap_short_gui">Controle da interface de apps</string>
+    <string name="scheduled_cap_browser_title">Pesquisa na web e navegador integrado</string>
+    <string name="scheduled_cap_browser_summary">Acessa páginas da web com a WebView compartilhada e conectada, mesmo com o aparelho bloqueado</string>
+    <string name="scheduled_cap_device_read_title">Leitura de informações do dispositivo</string>
+    <string name="scheduled_cap_device_read_summary">Histórico de notificações, calendário, uso de apps, status do sistema e registros pessoais</string>
+    <string name="scheduled_cap_device_action_title">Controles do dispositivo</string>
+    <string name="scheduled_cap_device_action_summary">Permite ações de escrita, como configurações do sistema, volume e alarmes</string>
+    <string name="scheduled_cap_terminal_title">Terminal, arquivos e Linux</string>
+    <string name="scheduled_cap_terminal_summary">Executa comandos do Android/Linux e lê ou grava arquivos do espaço de trabalho</string>
+    <string name="scheduled_cap_mcp_title">Ferramentas remotas MCP</string>
+    <string name="scheduled_cap_mcp_summary">Chama ferramentas de servidores MCP ativadas no Eta</string>
+    <string name="scheduled_cap_gui_title">Automação da interface de apps (GUI)</string>
+    <string name="scheduled_cap_gui_summary">Desativado por padrão; executa silenciosamente em uma tela virtual quando compatível, caso contrário envia um lembrete para executar após desbloquear</string>
+
+    <!-- Editor screen -->
+    <string name="scheduled_editor_section_content">Conteúdo da tarefa</string>
+    <string name="scheduled_editor_name_label">Nome da tarefa</string>
+    <string name="scheduled_editor_name_placeholder">Ex.: Resumo noturno diário</string>
+    <string name="scheduled_editor_name_label_with_example">Nome da tarefa (ex.: Resumo noturno diário)</string>
+    <string name="scheduled_editor_prompt_label">O que o Eta deve fazer</string>
+    <string name="scheduled_editor_prompt_placeholder">Descreva o objetivo, as fontes de dados e o formato de saída esperado em linguagem natural</string>
+    <string name="scheduled_editor_section_schedule">Agendamento</string>
+    <string name="scheduled_editor_trigger_time">Horário de acionamento</string>
+    <string name="scheduled_editor_interval_label">Intervalo de repetição</string>
+    <string name="scheduled_editor_once_delay_label">Atraso a partir de agora</string>
+    <string name="scheduled_editor_cron_label">Expressão Cron de 5 campos (min hr dom mon dow)</string>
+    <string name="scheduled_editor_schedule_preview">Prévia do agendamento</string>
+    <string name="scheduled_editor_section_delivery">Notificações</string>
+    <string name="scheduled_editor_result_notification">Notificações de resultado</string>
+    <string name="scheduled_editor_show_progress_title">Mostrar notificação de progresso durante a execução</string>
+    <string name="scheduled_editor_show_progress_summary">Quando desativado, executa silenciosamente em segundo plano sem cápsula na barra de status e só entrega o resultado ao concluir</string>
+    <string name="scheduled_editor_advanced_collapse">Ocultar configurações avançadas</string>
+    <string name="scheduled_editor_advanced_expand">Configurações avançadas (modelo, permissões, sessão e horário de silêncio)</string>
+    <string name="scheduled_editor_advanced_summary">Os padrões são otimizados para execução silenciosa em segundo plano com o aparelho bloqueado</string>
+    <string name="scheduled_editor_section_model">Modelo e raciocínio</string>
+    <string name="scheduled_editor_reasoning_effort">Esforço de raciocínio</string>
+    <string name="scheduled_effort_follow_default">Seguir o padrão global</string>
+    <string name="scheduled_effort_model_default">Padrão do modelo</string>
+    <string name="scheduled_editor_section_capabilities">Capacidades por tarefa</string>
+    <string name="scheduled_editor_section_session_policy">Sessão e proteções</string>
+    <string name="scheduled_editor_session_mode">Destino do resultado</string>
+    <string name="scheduled_editor_misfire_policy">Quando perder o horário</string>
+    <string name="scheduled_editor_quiet_hours_title">Horário de silêncio (23:00 – 07:30)</string>
+    <string name="scheduled_editor_quiet_hours_summary">Acionamentos recorrentes dentro do horário de silêncio são ignorados automaticamente</string>
+    <string name="scheduled_editor_timeout">Duração máxima por execução</string>
+
+    <string name="scheduled_trigger_daily">Diário</string>
+    <string name="scheduled_trigger_weekdays">Dias úteis</string>
+    <string name="scheduled_trigger_weekly">Semanal</string>
+    <string name="scheduled_trigger_interval">Intervalo</string>
+    <string name="scheduled_trigger_once">Uma vez</string>
+    <string name="scheduled_trigger_cron">Cron</string>
+
+    <string name="scheduled_delivery_option_always">Notificar após cada execução</string>
+    <string name="scheduled_delivery_option_on_change">Notificar apenas quando houver alterações</string>
+    <string name="scheduled_delivery_option_silent">Arquivar silenciosamente sem notificações</string>
+
+    <string name="scheduled_session_option_isolated">Arquivo isolado a cada execução (manter o chat principal limpo)</string>
+    <string name="scheduled_session_option_dedicated">Canal dedicado (acrescentar em ordem cronológica)</string>
+
+    <string name="scheduled_misfire_option_catchup">Recuperar uma vez em até 3 horas</string>
+    <string name="scheduled_misfire_option_skip">Ignorar se perder o horário</string>
+
+    <string name="scheduled_timeout_2m">2 minutos</string>
+    <string name="scheduled_timeout_5m_recommended">5 minutos (recomendado)</string>
+    <string name="scheduled_timeout_10m">10 minutos</string>
+    <string name="scheduled_timeout_15m">15 minutos</string>
+
+    <plurals name="scheduled_delay_days">
+        <item quantity="one">Em %1$d dia</item>
+        <item quantity="other">Em %1$d dias</item>
+    </plurals>
+    <plurals name="scheduled_delay_hours">
+        <item quantity="one">Em %1$d hora</item>
+        <item quantity="other">Em %1$d horas</item>
+    </plurals>
+    <plurals name="scheduled_delay_minutes">
+        <item quantity="one">Em %1$d min</item>
+        <item quantity="other">Em %1$d min</item>
+    </plurals>
+
+    <string name="scheduled_weekday_narrow_mon">S</string>
+    <string name="scheduled_weekday_narrow_tue">T</string>
+    <string name="scheduled_weekday_narrow_wed">Q</string>
+    <string name="scheduled_weekday_narrow_thu">Q</string>
+    <string name="scheduled_weekday_narrow_fri">S</string>
+    <string name="scheduled_weekday_narrow_sat">S</string>
+    <string name="scheduled_weekday_narrow_sun">D</string>
+
+    <!-- UI Formatting -->
+    <string name="scheduled_delivery_badge_always">Notificar a cada execução</string>
+    <string name="scheduled_delivery_badge_on_change">Apenas em alterações</string>
+    <string name="scheduled_delivery_badge_silent">Arquivo silencioso</string>
+    <string name="scheduled_session_mode_isolated_label">Arquivo isolado a cada execução (fora do chat principal)</string>
+    <string name="scheduled_session_mode_dedicated_label">Canal de conversa dedicado</string>
+
+    <string name="scheduled_status_running">Em execução</string>
+    <string name="scheduled_status_delivered">Entregue</string>
+    <string name="scheduled_status_no_change">Sem alterações</string>
+    <string name="scheduled_status_skipped">Ignorada</string>
+    <string name="scheduled_status_failed">Falhou</string>
+    <string name="scheduled_status_timeout">Tempo esgotado</string>
+    <string name="scheduled_status_cancelled">Parada</string>
+    <string name="scheduled_status_never_run">Ainda não executada</string>
+
+    <string name="scheduled_trigger_source_schedule">Agendada</string>
+    <string name="scheduled_trigger_source_manual">Execução manual</string>
+    <string name="scheduled_trigger_source_misfire_catchup">Recuperação</string>
+
+    <string name="scheduled_timestamp_today">Hoje %1$s</string>
+    <string name="scheduled_timestamp_yesterday">Ontem %1$s</string>
+    <string name="scheduled_date_time_short">%1$d/%2$d %3$s</string>
+    <string name="scheduled_duration_under_1s">&lt;1s</string>
+    <string name="scheduled_duration_seconds">%1$ds</string>
+    <string name="scheduled_duration_minutes_seconds">%1$dmin %2$ds</string>
+
+    <!-- Schedule calculator -->
+    <string name="scheduled_error_invalid_timezone">ID de fuso horário inválido: %1$s</string>
+    <string name="scheduled_error_once_time_required">Defina um horário de acionamento para a tarefa única</string>
+    <string name="scheduled_error_once_time_in_past">O horário de acionamento da tarefa única deve estar no futuro</string>
+    <string name="scheduled_error_time_out_of_range">O horário está fora do intervalo válido</string>
+    <string name="scheduled_error_weekly_days_required">Selecione pelo menos um dia da semana</string>
+    <string name="scheduled_error_interval_out_of_range">O intervalo fixo deve estar entre %1$d minutos e 7 dias</string>
+    <string name="scheduled_error_cron_invalid">Expressão Cron inválida. Use 5 campos (min hr dom mon dow), ex.: 0 9 * * 1-5</string>
+    <string name="scheduled_error_cron_no_future_run">Esta expressão Cron não tem horário de execução correspondente nos próximos 4 anos</string>
+
+    <string name="scheduled_skip_quiet_hours">Ignorada durante o horário de silêncio</string>
+    <string name="scheduled_skip_misfire_policy">Horário agendado perdido; ignorada conforme a política</string>
+    <string name="scheduled_skip_misfire_window_expired">Horário agendado perdido após a janela de recuperação; ignorada</string>
+
+    <string name="scheduled_schedule_once_unset">Tarefa única</string>
+    <string name="scheduled_schedule_daily">Diariamente às %1$s</string>
+    <string name="scheduled_schedule_weekdays">Dias úteis às %1$s</string>
+    <string name="scheduled_schedule_weekends">Fins de semana às %1$s</string>
+    <string name="scheduled_schedule_weekly_generic">Semanalmente às %1$s</string>
+    <string name="scheduled_schedule_weekly_days">Todo(a) %1$s às %2$s</string>
+    <string name="scheduled_day_list_separator">", "</string>
+    <string name="scheduled_schedule_cron">Cron · %1$s</string>
+    <string name="scheduled_cron_unset">Não configurado</string>
+
+    <string name="scheduled_weekday_short_mon">seg</string>
+    <string name="scheduled_weekday_short_tue">ter</string>
+    <string name="scheduled_weekday_short_wed">qua</string>
+    <string name="scheduled_weekday_short_thu">qui</string>
+    <string name="scheduled_weekday_short_fri">sex</string>
+    <string name="scheduled_weekday_short_sat">sáb</string>
+    <string name="scheduled_weekday_short_sun">dom</string>
+
+    <string name="scheduled_next_run_unscheduled">Não agendada</string>
+    <string name="scheduled_next_run_soon">Começando em breve</string>
+    <plurals name="scheduled_next_run_in_minutes">
+        <item quantity="one">Em %1$d min (%2$s)</item>
+        <item quantity="other">Em %1$d min (%2$s)</item>
+    </plurals>
+    <string name="scheduled_next_run_today">Hoje %1$s</string>
+    <string name="scheduled_next_run_tomorrow">Amanhã %1$s</string>
+    <string name="scheduled_next_run_day_after_tomorrow">Em 2 dias, %1$s</string>
+
+    <plurals name="scheduled_interval_days">
+        <item quantity="one">A cada %1$d dia</item>
+        <item quantity="other">A cada %1$d dias</item>
+    </plurals>
+    <plurals name="scheduled_interval_hours">
+        <item quantity="one">A cada %1$d hora</item>
+        <item quantity="other">A cada %1$d horas</item>
+    </plurals>
+    <string name="scheduled_interval_hours_minutes">A cada %1$dh %2$dmin</string>
+    <plurals name="scheduled_interval_minutes">
+        <item quantity="one">A cada %1$d min</item>
+        <item quantity="other">A cada %1$d min</item>
+    </plurals>
+
+    <!-- Repository & runner runtime messages -->
+    <plurals name="scheduled_auto_disabled_consecutive_failures">
+        <item quantity="one">Falhou %1$d vez seguida; pausada automaticamente para evitar novas tentativas repetidas e consumo de bateria</item>
+        <item quantity="other">Falhou %1$d vezes seguidas; pausada automaticamente para evitar novas tentativas repetidas e consumo de bateria</item>
+    </plurals>
+    <string name="scheduled_run_interrupted_process_exit">O processo do app foi encerrado durante a execução; tarefa interrompida</string>
+    <string name="scheduled_skip_overlap_running">A execução anterior ainda está em andamento; acionamento sobreposto ignorado</string>
+    <string name="scheduled_skip_locked_gui_deferred">O dispositivo está bloqueado sem uma tela virtual em segundo plano; um lembrete foi enviado para você tocar e executar após desbloquear</string>
+    <string name="scheduled_skip_fgs_denied">O sistema bloqueou a inicialização do serviço em primeiro plano em segundo plano. Verifique as permissões de alarme exato e bateria irrestrita</string>
+    <string name="scheduled_error_no_model_configured">Nenhum modelo utilizável configurado. Configure um modelo em Provedores de modelo e tente novamente</string>
+    <string name="scheduled_run_timeout_summary">Ultrapassou o limite de %1$d segundos; parada automaticamente</string>
+    <string name="scheduled_run_cancelled_summary">Parada manualmente</string>
+    <string name="scheduled_run_no_change_summary">Verificado, sem alterações relevantes</string>
+    <string name="scheduled_run_completed_summary">Execução concluída</string>
+
+    <!-- Presets -->
+    <string name="scheduled_preset_evening_briefing_title">Resumo noturno diário</string>
+    <string name="scheduled_preset_evening_briefing_subtitle">Resuma notificações importantes perdidas, uso de apps e a agenda de amanhã</string>
+    <string name="scheduled_preset_evening_briefing_name">Resumo noturno diário</string>
+    <string name="scheduled_preset_evening_briefing_prompt">Prepare um resumo noturno conciso de hoje:\n1. Revise as notificações importantes de hoje e destaque itens que posso ter perdido e que precisam de acompanhamento (ignore anúncios e avisos rotineiros do sistema).\n2. Verifique o calendário de amanhã em busca de horários importantes e de qualquer coisa que precise de preparação antecipada.\n3. Resuma brevemente a distribuição do uso de apps de hoje (se a permissão estiver disponível).\nMantenha a saída concisa o suficiente para ler em uma tela, com os pontos principais primeiro.</string>
+
+    <string name="scheduled_preset_morning_digest_title">Resumo matinal de dias úteis</string>
+    <string name="scheduled_preset_morning_digest_subtitle">Destaques da manhã combinando a agenda de hoje, o clima local e temas acompanhados</string>
+    <string name="scheduled_preset_morning_digest_name">Resumo matinal de dias úteis</string>
+    <string name="scheduled_preset_morning_digest_prompt">Prepare o resumo matinal de hoje para mim:\n1. Verifique os eventos e lembretes do calendário de hoje.\n2. Consulte o clima de hoje para minha localização atual ou cidade habitual, com dicas de roupa e deslocamento.\n3. Se minha memória de longo prazo listar projetos em andamento ou temas que acompanho, lembre-me das atualizações importantes.\nMantenha o tom natural e conciso, indo direto ao ponto.</string>
+
+    <string name="scheduled_preset_web_watcher_title">Radar de alterações na web</string>
+    <string name="scheduled_preset_web_watcher_subtitle">Verifique uma página da web conforme o agendamento; notifique imediatamente em caso de alterações e fique em silêncio caso contrário</string>
+    <string name="scheduled_preset_web_watcher_name">Radar de alterações na web</string>
+    <string name="scheduled_preset_web_watcher_prompt">Monitore as atualizações mais recentes na minha página da web de destino (substitua isto pela URL ou tema que você quer acompanhar):\n- Leia o conteúdo atual da página e compare-o com o estado anterior salvo no memo da tarefa.\n- Se não houver atualizações relevantes, chame scheduled_task_report com no_change para ficar em silêncio.\n- Se você encontrar novos anúncios, alterações de preço ou atualizações de status, atualize o memo e informe brevemente o que mudou.</string>
+
+    <string name="scheduled_preset_weekly_review_title">Revisão semanal do celular e de hábitos</string>
+    <string name="scheduled_preset_weekly_review_subtitle">Resumo de domingo à noite do tempo semanal em apps, uso de armazenamento e limpeza de memória</string>
+    <string name="scheduled_preset_weekly_review_name">Revisão semanal do celular</string>
+    <string name="scheduled_preset_weekly_review_prompt">Crie uma revisão semanal leve para mim:\n1. Resuma as mudanças no uso de apps nesta semana e os apps que mais consumiram tempo.\n2. Verifique o espaço de armazenamento do dispositivo e arquivos grandes relevantes ou uso incomum (se as permissões permitirem).\n3. Sugira 3 melhorias concretas e acionáveis para a próxima semana.\nAtenha-se estritamente aos fatos observados, sem especulação.</string>
+</resources>

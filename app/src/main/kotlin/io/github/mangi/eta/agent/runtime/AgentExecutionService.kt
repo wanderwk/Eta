@@ -20,6 +20,7 @@ import androidx.core.app.NotificationCompat
 import androidx.core.content.ContextCompat
 import io.github.mangi.eta.R
 import io.github.mangi.eta.agent.overlay.AgentOverlayStatus
+import io.github.mangi.eta.agent.overlay.EtaFloatingBubbleService
 import io.github.mangi.eta.core.AndroidAgentLogger
 import io.github.mangi.eta.core.safeLogType
 import io.github.mangi.eta.ui.MainActivity
@@ -239,6 +240,9 @@ internal class AgentExecutionService : Service() {
         private var suppressLiveUpdate: Boolean = false
         private var publishedSignature: String? = null
 
+        /** Há alguma tarefa do agente em andamento (usado pela bolha flutuante). */
+        fun hasActiveRun(): Boolean = activeRunCount > 0
+
         /**
          * Agent run 的当前状态，供通知与状态栏胶囊展示；null 表示没有 Agent run 在跑。
          * 只在离散展示字段变化时刷新通知，避免流式事件把通知更新频率推到系统限流。
@@ -255,8 +259,19 @@ internal class AgentExecutionService : Service() {
             suppressLiveUpdate: Boolean = false,
         ) {
             mainHandler.post {
+                val previousActiveRunCount = this.activeRunCount
                 runStatus = status
                 this.activeRunCount = activeRunCount
+                // Bolha flutuante (modo padrão) acompanha a tarefa: sobe o
+                // serviço dela quando a primeira tarefa fica ativa e avisa
+                // quando a última termina. Fica aqui, e não em acquire/release,
+                // porque as leases também cobrem terminal e tarefas
+                // silenciosas, que não devem mostrar bolha.
+                if (previousActiveRunCount == 0 && activeRunCount > 0) {
+                    EtaFloatingBubbleService.onAgentRunStarted(context)
+                } else if (previousActiveRunCount > 0 && activeRunCount == 0) {
+                    EtaFloatingBubbleService.onAgentRunEnded()
+                }
                 currentConversationId = conversationId
                 currentArchivedSource = archivedSource
                 currentArchivedKey = archivedKey

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_err_codex_callback_start">Não foi possível iniciar o retorno de login do Codex. Conclua qualquer outro login e tente novamente.</string>
+    <string name="auth_err_code_expired">Código de verificação expirado. Faça login novamente.</string>
+    <string name="auth_err_access_denied">O login não foi autorizado.</string>
+    <string name="auth_err_account_mismatch">A conta conectada não corresponde à conta original. Crie uma nova conexão de provedor.</string>
+    <string name="auth_err_account_context_mismatch">O contexto atualizado da conta não corresponde. Faça login novamente.</string>
+    <string name="auth_err_session_expired">Sessão de login expirada. Faça login novamente.</string>
+    <string name="auth_err_client_rejected">O serviço de autorização não aceitou este cliente.</string>
+    <string name="auth_err_request_failed">Falha na solicitação de autorização (HTTP %1$d). Tente novamente mais tarde.</string>
+    <string name="auth_err_incomplete_response">O serviço de autorização retornou dados incompletos.</string>
+    <string name="auth_err_invalid_response">O serviço de autorização retornou dados inválidos.</string>
+    <string name="auth_err_login_required">Faça login nesta conta do provedor primeiro.</string>
+    <string name="auth_err_plan_permission_required">As credenciais da conta não podem ser usadas nesta conexão de assinatura. Faça login novamente.</string>
+    <string name="auth_err_provider_missing">A conexão do provedor não existe.</string>
+    <string name="auth_err_session_changed">O estado de login mudou. Tente novamente.</string>
+    <string name="auth_err_unsupported_auth_mode">Esta conexão não oferece suporte a login de conta.</string>
+    <string name="auth_err_response_too_large">O serviço de autorização retornou dados demais.</string>
+    <string name="auth_err_invalid_http_response">O serviço de autorização retornou uma resposta inválida (HTTP %1$d).</string>
+    <string name="auth_err_network">Não foi possível conectar ao serviço de autorização. Verifique sua rede e tente novamente.</string>
+    <string name="auth_err_codex_account_missing">Faltam informações do espaço de trabalho nas credenciais do Codex. Faça login novamente.</string>
+    <string name="auth_err_key_unavailable">A chave de criptografia de credenciais está indisponível. Saia e faça login novamente.</string>
+    <string name="auth_err_storage_failed">Não foi possível ler ou gravar as credenciais de login. Saia e faça login novamente.</string>
+    <string name="auth_callback_success_html">Autorização recebida. Volte ao Eta para concluir o login.</string>
+    <string name="auth_callback_failed_html">Autorização incompleta. Volte ao Eta e tente novamente.</string>
+    <string name="auth_err_login_timeout">Tempo limite de login esgotado. Tente novamente.</string>
+    <string name="auth_err_callback_unavailable">Não foi possível receber o retorno de login. Tente novamente.</string>
+    <string name="auth_err_callback_invalid">Retorno de login inválido.</string>
+    <string name="auth_err_oidc_keys_unavailable">Não foi possível verificar a identidade da conta no momento. Tente novamente mais tarde.</string>
+    <string name="auth_err_oidc_invalid_keys">O serviço de autorização retornou chaves de verificação de identidade inválidas.</string>
+    <string name="auth_err_oidc_identity_invalid">Não foi possível verificar a conta conectada. Faça login novamente.</string>
+    <string name="auth_err_oidc_token_invalid">O serviço de autorização retornou credenciais de identidade inválidas.</string>
+
+    <string name="mcp_err_server_not_found">O servidor MCP não existe.</string>
+    <string name="mcp_err_tool_empty">A ferramenta MCP retornou uma resposta vazia.</string>
+    <string name="mcp_err_init_empty">A inicialização do MCP retornou uma resposta vazia.</string>
+    <string name="mcp_err_unsupported_protocol">O servidor MCP retornou uma versão de protocolo sem suporte.</string>
+    <string name="mcp_err_client_closed">O cliente MCP está fechado.</string>
+    <string name="mcp_err_tools_list_empty">O MCP tools/list retornou uma resposta vazia.</string>
+    <string name="mcp_err_tools_list_legacy">O MCP tools/list retornou um resultado de protocolo antigo.</string>
+    <string name="mcp_err_tools_list_unsupported">O MCP tools/list retornou um tipo de resultado sem suporte.</string>
+    <string name="mcp_err_client_busy">O cliente MCP está executando outra solicitação.</string>
+    <string name="mcp_err_body_empty">O corpo da resposta MCP está vazio.</string>
+    <string name="mcp_err_id_mismatch">O ID da resposta MCP não corresponde.</string>
+    <string name="mcp_err_missing_result">Falta o resultado na resposta MCP.</string>
+    <string name="mcp_err_response_too_large">A resposta MCP excede o limite de tamanho.</string>
+    <string name="mcp_err_http_status">Falha na solicitação MCP: HTTP %1$d %2$s</string>
+    <string name="mcp_err_protocol_code">Erro de protocolo MCP: code=%1$d %2$s</string>
+    <string name="mcp_err_invalid_url">URL MCP inválida.</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Assistant overlay features settings -->
+    <string name="features_settings_title">Features</string>
+    <string name="features_settings_ocr_title">Offline OCR</string>
+    <string name="features_settings_ocr_summary">Recognize text from the marked screen area on the device, without sending it to a server</string>
+    <string name="features_settings_translate_title">Translate screen</string>
+    <string name="features_settings_translate_summary">Translate the text of the marked screen area</string>
+    <string name="features_settings_gestures_title">Bubble gestures</string>
+    <string name="features_settings_gestures_summary">Double-tap the bubble to mark an area; flick it to open or close the panel</string>
+    <string name="features_settings_tile_title">Quick settings tile</string>
+    <string name="features_settings_tile_summary">Show the Eta tile in the quick settings panel</string>
+    <string name="features_settings_widget_title">Home screen widget</string>
+    <string name="features_settings_widget_summary">Allow the Eta widget on the home screen</string>
+    <string name="features_settings_battery_title">Battery saver</string>
+    <string name="features_settings_battery_summary">Postpone scheduled tasks while the battery is low and the device is not charging</string>
+    <string name="features_settings_battery_threshold_title">Battery threshold</string>
+    <string name="features_settings_battery_threshold_summary">Postpone scheduled tasks at or below this battery level</string>
+    <string name="features_settings_battery_threshold_option">%1$d%%</string>
+    <string name="features_settings_note">Turning off the tile or the widget removes it right away; turning it back on may require adding it again from the system panel or the home screen.</string>
+
+    <!-- Scheduled task postponed by the battery saver -->
+    <string name="scheduled_skip_battery_saver">Postponed by battery saver: battery at %1$d%% (threshold %2$d%%) and not charging</string>
+</resources>

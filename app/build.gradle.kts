@@ -94,7 +94,7 @@ android {
     }
 
     androidResources {
-        localeFilters += listOf("en", "b+zh+Hans", "b+zh+Hant")
+        localeFilters += listOf("en", "b+zh+Hans", "b+zh+Hant", "b+pt+BR")
     }
 
     packaging {
@@ -199,6 +199,12 @@ dependencies {
 
     // Coroutines：显式引入，避免依赖传递版本不确定
     implementation(libs.kotlinx.coroutines.android)
+
+    // ML Kit: OCR offline (modelo latino bundled no APK) + tradução para
+    // português com detecção de idioma (modelos de tradução sob demanda)
+    implementation(libs.mlkit.text.recognition)
+    implementation(libs.mlkit.translate)
+    implementation(libs.mlkit.language.id)
 
     testImplementation(libs.junit)
     testImplementation(libs.json)

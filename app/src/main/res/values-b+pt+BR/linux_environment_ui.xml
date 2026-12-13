@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="linux_environment_configuration">Configuração do ambiente</string>
+    <string name="linux_environment_files">Arquivos e diretórios</string>
+    <string name="linux_environment_base_ready">Ambiente base pronto; instale as ferramentas base a seguir</string>
+    <string name="linux_environment_tools_ready">Ferramentas base prontas; instale ferramentas de extensão conforme necessário</string>
+    <string name="linux_environment_shared_folders_summary">Montar diretórios do Android no ambiente Linux</string>
+    <string name="linux_debian_repair_failed">As verificações ou a recuperação de pacotes do Debian não foram concluídas. Verifique se nenhuma outra tarefa do gerenciador de pacotes está em execução e tente novamente. Se ainda falhar, execute dpkg --configure -a e apt-get --fix-broken install no terminal do Debian para inspecionar o erro.</string>
+    <string name="linux_debian_install_timeout">Tempo limite esgotado na instalação das ferramentas base do Debian. Tente novamente para verificar e recuperar operações de pacote inacabadas.</string>
+    <string name="linux_debian_install_failed">Falha na instalação das ferramentas base do Debian. Verifique os repositórios, outras tarefas do gerenciador de pacotes e o armazenamento disponível no terminal do Debian.</string>
+</resources>

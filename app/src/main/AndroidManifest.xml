@@ -177,6 +177,35 @@
         </service>
 
         <service
+            android:name=".agent.overlay.EtaFloatingBubbleService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-enabled floating bubble shown during background agent tasks (or always, if the user opts in) for quick assistant access, screen area marking and copying screen text over other apps" />
+        </service>
+
+        <!-- Tile das configurações rápidas: liga/desliga a bolha flutuante.
+             Habilitado por padrão (quickSettingsTileEnabled); a tela de
+             configurações desabilita o componente via EtaFeatureComponents. -->
+        <service
+            android:name=".agent.overlay.EtaQuickSettingsTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_atom"
+            android:label="@string/quick_settings_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="true" />
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
+
+        <service
             android:name=".agent.accessibility.AgentAccessibilityService"
             android:exported="true"
             android:label="@string/agent_accessibility_label"
@@ -213,6 +242,23 @@
         <receiver
             android:name=".agent.mcp.server.McpServerActionReceiver"
             android:exported="false" />
+
+        <!-- Widget da tela inicial (RemoteViews): Perguntar / Marcar área /
+             Bolha liga-desliga. Habilitado por padrão (homeWidgetEnabled);
+             desabilitar o componente via EtaFeatureComponents remove os
+             widgets já colocados. exported=false: só o sistema e os
+             PendingIntents do próprio app alcançam o receiver. -->
+        <receiver
+            android:name=".ui.widget.EtaHomeWidgetProvider"
+            android:exported="false"
+            android:label="@string/home_widget_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/eta_home_widget_info" />
+        </receiver>
 
         <receiver
             android:name=".agent.scheduler.ScheduledTaskSystemReceiver"

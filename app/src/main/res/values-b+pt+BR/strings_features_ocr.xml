@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Marcar área: OCR offline (reconhecimento de texto embutido do ML Kit) -->
+    <string name="screen_mark_ocr_badge">Texto reconhecido por OCR</string>
+    <string name="screen_mark_ocr_running">Reconhecendo texto (OCR)…</string>
+
+    <!-- Marcar área: traduzir o texto selecionado para português (ML Kit Translate) -->
+    <string name="screen_mark_translate">Traduzir</string>
+    <string name="screen_mark_translate_detecting">Detectando idioma…</string>
+    <string name="screen_mark_translate_downloading">Baixando modelo de tradução (na primeira vez precisa de internet)…</string>
+    <string name="screen_mark_translate_running">Traduzindo…</string>
+    <string name="screen_mark_translate_result_title">Tradução (português)</string>
+    <string name="screen_mark_translate_copy">Copiar tradução</string>
+    <string name="screen_mark_translate_copied">Tradução copiada</string>
+    <string name="screen_mark_translate_already_portuguese">Este texto já está em português.</string>
+    <string name="screen_mark_translate_undetermined">Não foi possível identificar o idioma deste texto.</string>
+    <string name="screen_mark_translate_model_failed">Não foi possível baixar o modelo de tradução. Verifique sua conexão e tente novamente.</string>
+    <string name="screen_mark_translate_failed">A tradução falhou. Tente novamente.</string>
+</resources>

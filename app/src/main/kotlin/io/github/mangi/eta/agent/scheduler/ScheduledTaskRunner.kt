@@ -2,6 +2,9 @@ package io.github.mangi.eta.agent.scheduler
 
 import android.app.KeyguardManager
 import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.os.BatteryManager
 import android.os.PowerManager
 import io.github.mangi.eta.EtaApp
 import io.github.mangi.eta.R
@@ -35,6 +38,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
@@ -186,6 +190,42 @@ internal object ScheduledTaskRunner {
             )
             ScheduledTaskNotificationManager.notifyGuiReadyForUser(context, task, reason)
             return false
+        }
+
+        // Economia de bateria: tarefa agendada (não manual) com bateria em
+        // ou abaixo do limiar e sem carregar não executa agora. Segue o
+        // mesmo adiamento da tela bloqueada acima: registra a ocorrência
+        // como SKIPPED com o motivo (visível no histórico e no resumo da
+        // tarefa, sem contar como falha nem disparar o corte por falhas
+        // consecutivas) e
+        // avança a agenda, então tarefa recorrente volta a rodar na
+        // próxima ocorrência se a bateria já estiver acima do limiar ou
+        // carregando. Tarefa única (ONCE) é encerrada por esse avanço,
+        // igual aos demais adiamentos, mas fica registrada — não some em
+        // silêncio. Execução manual nunca é barrada: foi o usuário quem
+        // pediu para rodar agora.
+        if (triggerSource != ScheduledTaskTriggerSource.MANUAL) {
+            val batteryDeferral = batterySaverDeferral(context)
+            if (batteryDeferral != null) {
+                val reason = context.getString(
+                    R.string.scheduled_skip_battery_saver,
+                    batteryDeferral.levelPercent,
+                    batteryDeferral.thresholdPercent,
+                )
+                AndroidAgentLogger.warn(
+                    "Scheduled task postponed by battery saver: task=${task.id} " +
+                        "level=${batteryDeferral.levelPercent}% " +
+                        "threshold=${batteryDeferral.thresholdPercent}%",
+                )
+                recordSkippedAndAdvance(
+                    context = context,
+                    task = task,
+                    triggerSource = triggerSource,
+                    scheduledForAt = scheduledForAt,
+                    reason = reason,
+                )
+                return false
+            }
         }
 
         // 未开启「运行时显示进度通知」且设备具备免 FGS 后台网络豁免（电池无限制 / Root / 前台）时，
@@ -560,6 +600,64 @@ internal object ScheduledTaskRunner {
             subagentTools = globalSubagentTools,
         )
     }
+
+    private data class BatterySaverDeferral(
+        val levelPercent: Int,
+        val thresholdPercent: Int,
+    )
+
+    /**
+     * Decide se a economia de bateria adia a execução agora.
+     *
+     * Retorna o adiamento só quando o recurso está ligado, o nível está em
+     * ou abaixo do limiar e o aparelho não está carregando nem ligado na
+     * tomada. Qualquer erro de leitura (configurações ou bateria) é
+     * fail-open: retorna null e a tarefa executa normalmente, para uma
+     * leitura quebrada nunca bloquear o agendador.
+     */
+    private suspend fun batterySaverDeferral(context: Context): BatterySaverDeferral? {
+        val settings = runCatching {
+            RuntimeConfigRepository.assistantOverlaySettingsFlow().first()
+        }.getOrNull() ?: return null
+        if (!settings.batterySaverEnabled) return null
+        val thresholdPercent = settings.batterySaverThresholdPercent.coerceIn(1, 100)
+        val battery = readBatteryState(context) ?: return null
+        if (battery.chargingOrPlugged) return null
+        if (battery.levelPercent > thresholdPercent) return null
+        return BatterySaverDeferral(
+            levelPercent = battery.levelPercent,
+            thresholdPercent = thresholdPercent,
+        )
+    }
+
+    private data class BatteryState(
+        val levelPercent: Int,
+        val chargingOrPlugged: Boolean,
+    )
+
+    /**
+     * Lê nível e carregamento pelo sticky intent [Intent.ACTION_BATTERY_CHANGED].
+     * Retorna null (fail-open) se o intent vier vazio ou com nível/escala
+     * inválidos. Ligado na tomada conta como carregando, mesmo com a
+     * bateria cheia ou em carga lenta.
+     */
+    private fun readBatteryState(context: Context): BatteryState? = runCatching {
+        val intent = context.registerReceiver(
+            null,
+            IntentFilter(Intent.ACTION_BATTERY_CHANGED),
+        ) ?: return null
+        val level = intent.getIntExtra(BatteryManager.EXTRA_LEVEL, -1)
+        val scale = intent.getIntExtra(BatteryManager.EXTRA_SCALE, -1)
+        if (level < 0 || scale <= 0) return null
+        val status = intent.getIntExtra(BatteryManager.EXTRA_STATUS, -1)
+        val plugged = intent.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0)
+        BatteryState(
+            levelPercent = (level * 100 / scale).coerceIn(0, 100),
+            chargingOrPlugged = plugged != 0 ||
+                status == BatteryManager.BATTERY_STATUS_CHARGING ||
+                status == BatteryManager.BATTERY_STATUS_FULL,
+        )
+    }.getOrNull()
 
     /** 仅当设备处于锁屏状态，且不满足后台受信任虚拟屏条件时，避免后台强闯物理主屏。 */
     private fun shouldDeferLockedGuiTask(context: Context): Boolean {
